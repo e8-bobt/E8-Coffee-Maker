@@ -1,0 +1,3562 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF9F5" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Sổ Tay Cà Phê" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Sổ Tay Pha Cà Phê Thủ Công — Craft Brew Journal</title>
+  
+  <style id="tw">/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-serif: Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --color-amber-100: oklch(96.2% 0.059 95.617);
+    --color-emerald-400: oklch(76.5% 0.177 163.223);
+    --color-sky-700: oklch(50% 0.134 242.749);
+    --color-stone-300: oklch(86.9% 0.005 56.366);
+    --color-stone-400: oklch(70.9% 0.01 56.259);
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-xs: 20rem;
+    --container-md: 28rem;
+    --container-2xl: 42rem;
+    --container-7xl: 80rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --tracking-tight: -0.025em;
+    --tracking-wider: 0.05em;
+    --tracking-widest: 0.1em;
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --leading-relaxed: 1.625;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --animate-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+    --blur-sm: 8px;
+    --blur-md: 12px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+    --color-paper: #FBF9F5;
+    --color-cream: #F4EFE6;
+    --color-sand: #E8E0D2;
+    --color-espresso: #241811;
+    --color-roast: #3E2A1E;
+    --color-muted: #6E5D52;
+    --color-amber-craft: #D96B27;
+    --color-amber-bright: #FF751F;
+    --color-amber-light: #FDF1E8;
+    --color-olive-craft: #3D5919;
+    --color-olive-light: #EEF3E7;
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .visible {
+    visibility: visible;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .sticky {
+    position: sticky;
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .-top-12 {
+    top: calc(var(--spacing) * -12);
+  }
+  .top-0 {
+    top: 0px;
+  }
+  .top-1\/2 {
+    top: calc(1 / 2 * 100%);
+  }
+  .top-5 {
+    top: calc(var(--spacing) * 5);
+  }
+  .-right-12 {
+    right: calc(var(--spacing) * -12);
+  }
+  .right-5 {
+    right: calc(var(--spacing) * 5);
+  }
+  .left-3\.5 {
+    left: calc(var(--spacing) * 3.5);
+  }
+  .z-10 {
+    z-index: 10;
+  }
+  .z-30 {
+    z-index: 30;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .container {
+    width: 100%;
+    @media (width >= 40rem) {
+      max-width: 40rem;
+    }
+    @media (width >= 48rem) {
+      max-width: 48rem;
+    }
+    @media (width >= 64rem) {
+      max-width: 64rem;
+    }
+    @media (width >= 80rem) {
+      max-width: 80rem;
+    }
+    @media (width >= 96rem) {
+      max-width: 96rem;
+    }
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-0\.5 {
+    margin-top: calc(var(--spacing) * 0.5);
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-2\.5 {
+    margin-top: calc(var(--spacing) * 2.5);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-16 {
+    margin-top: calc(var(--spacing) * 16);
+  }
+  .mr-1 {
+    margin-right: var(--spacing);
+  }
+  .mb-1 {
+    margin-bottom: var(--spacing);
+  }
+  .mb-1\.5 {
+    margin-bottom: calc(var(--spacing) * 1.5);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-3 {
+    margin-bottom: calc(var(--spacing) * 3);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .mb-5 {
+    margin-bottom: calc(var(--spacing) * 5);
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+  .mb-8 {
+    margin-bottom: calc(var(--spacing) * 8);
+  }
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .h-2 {
+    height: calc(var(--spacing) * 2);
+  }
+  .h-2\.5 {
+    height: calc(var(--spacing) * 2.5);
+  }
+  .h-3\.5 {
+    height: calc(var(--spacing) * 3.5);
+  }
+  .h-4 {
+    height: calc(var(--spacing) * 4);
+  }
+  .h-5 {
+    height: calc(var(--spacing) * 5);
+  }
+  .h-6 {
+    height: calc(var(--spacing) * 6);
+  }
+  .h-7 {
+    height: calc(var(--spacing) * 7);
+  }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
+  .h-9 {
+    height: calc(var(--spacing) * 9);
+  }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+  .h-12 {
+    height: calc(var(--spacing) * 12);
+  }
+  .h-16 {
+    height: calc(var(--spacing) * 16);
+  }
+  .h-48 {
+    height: calc(var(--spacing) * 48);
+  }
+  .h-full {
+    height: 100%;
+  }
+  .max-h-\[90vh\] {
+    max-height: 90vh;
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-2 {
+    width: calc(var(--spacing) * 2);
+  }
+  .w-2\.5 {
+    width: calc(var(--spacing) * 2.5);
+  }
+  .w-3\.5 {
+    width: calc(var(--spacing) * 3.5);
+  }
+  .w-4 {
+    width: calc(var(--spacing) * 4);
+  }
+  .w-5 {
+    width: calc(var(--spacing) * 5);
+  }
+  .w-6 {
+    width: calc(var(--spacing) * 6);
+  }
+  .w-7 {
+    width: calc(var(--spacing) * 7);
+  }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
+  .w-9 {
+    width: calc(var(--spacing) * 9);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+  .w-12 {
+    width: calc(var(--spacing) * 12);
+  }
+  .w-16 {
+    width: calc(var(--spacing) * 16);
+  }
+  .w-48 {
+    width: calc(var(--spacing) * 48);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-7xl {
+    max-width: var(--container-7xl);
+  }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
+  .max-w-xs {
+    max-width: var(--container-xs);
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-y-1\/2 {
+    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .animate-ping {
+    animation: var(--animate-ping);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .list-inside {
+    list-style-position: inside;
+  }
+  .list-disc {
+    list-style-type: disc;
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-baseline {
+    align-items: baseline;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
+  }
+  .gap-1 {
+    gap: var(--spacing);
+  }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
+  }
+  :where(.space-y-1 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(var(--spacing) * var(--tw-space-y-reverse));
+    margin-block-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-1\.5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-2\.5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-3 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-4 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-6 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  .overflow-y-auto {
+    overflow-y: auto;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-x {
+    border-inline-style: var(--tw-border-style);
+    border-inline-width: 1px;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-amber-craft {
+    border-color: var(--color-amber-craft);
+  }
+  .border-amber-craft\/20 {
+    border-color: color-mix(in srgb, #D96B27 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-craft) 20%, transparent);
+    }
+  }
+  .border-amber-craft\/25 {
+    border-color: color-mix(in srgb, #D96B27 25%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-craft) 25%, transparent);
+    }
+  }
+  .border-olive-craft\/15 {
+    border-color: color-mix(in srgb, #3D5919 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-olive-craft) 15%, transparent);
+    }
+  }
+  .border-olive-craft\/20 {
+    border-color: color-mix(in srgb, #3D5919 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-olive-craft) 20%, transparent);
+    }
+  }
+  .border-olive-craft\/25 {
+    border-color: color-mix(in srgb, #3D5919 25%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-olive-craft) 25%, transparent);
+    }
+  }
+  .border-olive-craft\/30 {
+    border-color: color-mix(in srgb, #3D5919 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-olive-craft) 30%, transparent);
+    }
+  }
+  .border-sand {
+    border-color: var(--color-sand);
+  }
+  .border-sand\/80 {
+    border-color: color-mix(in srgb, #E8E0D2 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-sand) 80%, transparent);
+    }
+  }
+  .border-white\/10 {
+    border-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .bg-amber-bright {
+    background-color: var(--color-amber-bright);
+  }
+  .bg-amber-craft {
+    background-color: var(--color-amber-craft);
+  }
+  .bg-amber-craft\/10 {
+    background-color: color-mix(in srgb, #D96B27 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-craft) 10%, transparent);
+    }
+  }
+  .bg-amber-light {
+    background-color: var(--color-amber-light);
+  }
+  .bg-amber-light\/70 {
+    background-color: color-mix(in srgb, #FDF1E8 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-light) 70%, transparent);
+    }
+  }
+  .bg-amber-light\/80 {
+    background-color: color-mix(in srgb, #FDF1E8 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-light) 80%, transparent);
+    }
+  }
+  .bg-cream {
+    background-color: var(--color-cream);
+  }
+  .bg-cream\/30 {
+    background-color: color-mix(in srgb, #F4EFE6 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 30%, transparent);
+    }
+  }
+  .bg-cream\/40 {
+    background-color: color-mix(in srgb, #F4EFE6 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 40%, transparent);
+    }
+  }
+  .bg-cream\/50 {
+    background-color: color-mix(in srgb, #F4EFE6 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 50%, transparent);
+    }
+  }
+  .bg-cream\/60 {
+    background-color: color-mix(in srgb, #F4EFE6 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 60%, transparent);
+    }
+  }
+  .bg-cream\/70 {
+    background-color: color-mix(in srgb, #F4EFE6 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 70%, transparent);
+    }
+  }
+  .bg-cream\/80 {
+    background-color: color-mix(in srgb, #F4EFE6 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-cream) 80%, transparent);
+    }
+  }
+  .bg-emerald-400 {
+    background-color: var(--color-emerald-400);
+  }
+  .bg-espresso {
+    background-color: var(--color-espresso);
+  }
+  .bg-espresso\/60 {
+    background-color: color-mix(in srgb, #241811 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-espresso) 60%, transparent);
+    }
+  }
+  .bg-olive-craft {
+    background-color: var(--color-olive-craft);
+  }
+  .bg-olive-light {
+    background-color: var(--color-olive-light);
+  }
+  .bg-olive-light\/60 {
+    background-color: color-mix(in srgb, #EEF3E7 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-olive-light) 60%, transparent);
+    }
+  }
+  .bg-olive-light\/70 {
+    background-color: color-mix(in srgb, #EEF3E7 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-olive-light) 70%, transparent);
+    }
+  }
+  .bg-paper {
+    background-color: var(--color-paper);
+  }
+  .bg-paper\/95 {
+    background-color: color-mix(in srgb, #FBF9F5 95%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-paper) 95%, transparent);
+    }
+  }
+  .bg-stone-400 {
+    background-color: var(--color-stone-400);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/10 {
+    background-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .bg-white\/80 {
+    background-color: color-mix(in srgb, #fff 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 80%, transparent);
+    }
+  }
+  .bg-white\/90 {
+    background-color: color-mix(in srgb, #fff 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 90%, transparent);
+    }
+  }
+  .bg-gradient-to-r {
+    --tw-gradient-position: to right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .from-amber-craft {
+    --tw-gradient-from: var(--color-amber-craft);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-amber-bright {
+    --tw-gradient-to: var(--color-amber-bright);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .fill-current {
+    fill: currentcolor;
+  }
+  .p-2\.5 {
+    padding: calc(var(--spacing) * 2.5);
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
+  .p-3\.5 {
+    padding: calc(var(--spacing) * 3.5);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
+  }
+  .px-2\.5 {
+    padding-inline: calc(var(--spacing) * 2.5);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-3\.5 {
+    padding-inline: calc(var(--spacing) * 3.5);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
+  }
+  .py-16 {
+    padding-block: calc(var(--spacing) * 16);
+  }
+  .pt-0\.5 {
+    padding-top: calc(var(--spacing) * 0.5);
+  }
+  .pt-2 {
+    padding-top: calc(var(--spacing) * 2);
+  }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
+  .pt-4 {
+    padding-top: calc(var(--spacing) * 4);
+  }
+  .pr-4 {
+    padding-right: calc(var(--spacing) * 4);
+  }
+  .pb-1 {
+    padding-bottom: var(--spacing);
+  }
+  .pb-2\.5 {
+    padding-bottom: calc(var(--spacing) * 2.5);
+  }
+  .pb-3 {
+    padding-bottom: calc(var(--spacing) * 3);
+  }
+  .pb-6 {
+    padding-bottom: calc(var(--spacing) * 6);
+  }
+  .pl-9 {
+    padding-left: calc(var(--spacing) * 9);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .text-right {
+    text-align: right;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-5xl {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .text-\[11px\] {
+    font-size: 11px;
+  }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .leading-snug {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+  }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-\[0\.16em\] {
+    --tw-tracking: 0.16em;
+    letter-spacing: 0.16em;
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wider {
+    --tw-tracking: var(--tracking-wider);
+    letter-spacing: var(--tracking-wider);
+  }
+  .tracking-widest {
+    --tw-tracking: var(--tracking-widest);
+    letter-spacing: var(--tracking-widest);
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
+  }
+  .text-amber-100 {
+    color: var(--color-amber-100);
+  }
+  .text-amber-bright {
+    color: var(--color-amber-bright);
+  }
+  .text-amber-craft {
+    color: var(--color-amber-craft);
+  }
+  .text-espresso {
+    color: var(--color-espresso);
+  }
+  .text-muted {
+    color: var(--color-muted);
+  }
+  .text-muted\/50 {
+    color: color-mix(in srgb, #6E5D52 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-muted) 50%, transparent);
+    }
+  }
+  .text-olive-craft {
+    color: var(--color-olive-craft);
+  }
+  .text-paper {
+    color: var(--color-paper);
+  }
+  .text-roast {
+    color: var(--color-roast);
+  }
+  .text-sky-700 {
+    color: var(--color-sky-700);
+  }
+  .text-stone-300 {
+    color: var(--color-stone-300);
+  }
+  .text-stone-400 {
+    color: var(--color-stone-400);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .antialiased {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .opacity-65 {
+    opacity: 65%;
+  }
+  .shadow-2xl {
+    --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-editorial {
+    --tw-shadow: 0 4px 20px -2px var(--tw-shadow-color, rgba(36,24,17,.06)), 0 1px 3px 0 var(--tw-shadow-color, rgba(36,24,17,.04));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-lg {
+    --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-sm {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-amber-craft\/30 {
+    --tw-shadow-color: color-mix(in srgb, #D96B27 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-amber-craft) 30%, transparent) var(--tw-shadow-alpha), transparent);
+    }
+  }
+  .filter {
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .backdrop-blur-md {
+    --tw-backdrop-blur: blur(var(--blur-md));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .backdrop-blur-sm {
+    --tw-backdrop-blur: blur(var(--blur-sm));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-colors {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-200 {
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  @media (hover: hover) {
+    .group-hover\:border-espresso:is(:where(.group):hover *) {
+      border-color: var(--color-espresso);
+    }
+    .group-hover\:bg-amber-craft:is(:where(.group):hover *) {
+      background-color: var(--color-amber-craft);
+    }
+    .group-hover\:bg-amber-light:is(:where(.group):hover *) {
+      background-color: var(--color-amber-light);
+    }
+    .group-hover\:text-amber-craft:is(:where(.group):hover *) {
+      color: var(--color-amber-craft);
+    }
+    .group-hover\:text-white:is(:where(.group):hover *) {
+      color: var(--color-white);
+    }
+  }
+  .selection\:bg-amber-craft\/20 ::selection {
+    background-color: color-mix(in srgb, #D96B27 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-craft) 20%, transparent);
+    }
+  }
+  .selection\:bg-amber-craft\/20::selection {
+    background-color: color-mix(in srgb, #D96B27 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-craft) 20%, transparent);
+    }
+  }
+  .selection\:text-espresso ::selection {
+    color: var(--color-espresso);
+  }
+  .selection\:text-espresso::selection {
+    color: var(--color-espresso);
+  }
+  .placeholder\:text-muted\/70::placeholder {
+    color: color-mix(in srgb, #6E5D52 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-muted) 70%, transparent);
+    }
+  }
+  @media (hover: hover) {
+    .hover\:-translate-y-1:hover {
+      --tw-translate-y: calc(var(--spacing) * -1);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .hover\:border-amber-craft:hover {
+      border-color: var(--color-amber-craft);
+    }
+    .hover\:border-amber-craft\/50:hover {
+      border-color: color-mix(in srgb, #D96B27 50%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:border-amber-craft\/50:hover {
+        border-color: color-mix(in oklab, var(--color-amber-craft) 50%, transparent);
+      }
+    }
+    .hover\:border-espresso\/40:hover {
+      border-color: color-mix(in srgb, #241811 40%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:border-espresso\/40:hover {
+        border-color: color-mix(in oklab, var(--color-espresso) 40%, transparent);
+      }
+    }
+    .hover\:bg-amber-bright:hover {
+      background-color: var(--color-amber-bright);
+    }
+    .hover\:bg-amber-craft:hover {
+      background-color: var(--color-amber-craft);
+    }
+    .hover\:bg-espresso:hover {
+      background-color: var(--color-espresso);
+    }
+    .hover\:bg-olive-craft:hover {
+      background-color: var(--color-olive-craft);
+    }
+    .hover\:bg-olive-craft\/90:hover {
+      background-color: color-mix(in srgb, #3D5919 90%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-olive-craft\/90:hover {
+        background-color: color-mix(in oklab, var(--color-olive-craft) 90%, transparent);
+      }
+    }
+    .hover\:bg-white\/20:hover {
+      background-color: color-mix(in srgb, #fff 20%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-white\/20:hover {
+        background-color: color-mix(in oklab, var(--color-white) 20%, transparent);
+      }
+    }
+    .hover\:text-amber-craft:hover {
+      color: var(--color-amber-craft);
+    }
+    .hover\:text-espresso:hover {
+      color: var(--color-espresso);
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
+    .hover\:underline:hover {
+      text-decoration-line: underline;
+    }
+    .hover\:shadow-card-hover:hover {
+      --tw-shadow: 0 12px 28px -4px var(--tw-shadow-color, rgba(36,24,17,.10)), 0 4px 10px -2px var(--tw-shadow-color, rgba(36,24,17,.05));
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+  .focus\:border-amber-craft:focus {
+    border-color: var(--color-amber-craft);
+  }
+  .focus\:bg-white:focus {
+    background-color: var(--color-white);
+  }
+  .focus\:outline-none:focus {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  .active\:scale-95:active {
+    --tw-scale-x: 95%;
+    --tw-scale-y: 95%;
+    --tw-scale-z: 95%;
+    scale: var(--tw-scale-x) var(--tw-scale-y);
+  }
+  @media (width >= 40rem) {
+    .sm\:block {
+      display: block;
+    }
+    .sm\:hidden {
+      display: none;
+    }
+    .sm\:h-20 {
+      height: calc(var(--spacing) * 20);
+    }
+    .sm\:flex-initial {
+      flex: 0 auto;
+    }
+    .sm\:flex-row {
+      flex-direction: row;
+    }
+    .sm\:items-center {
+      align-items: center;
+    }
+    .sm\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+    .sm\:p-5 {
+      padding: calc(var(--spacing) * 5);
+    }
+    .sm\:p-7 {
+      padding: calc(var(--spacing) * 7);
+    }
+    .sm\:p-8 {
+      padding: calc(var(--spacing) * 8);
+    }
+    .sm\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
+    .sm\:py-10 {
+      padding-block: calc(var(--spacing) * 10);
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-4xl {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    .sm\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    .sm\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+    .sm\:text-xl {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:hidden {
+      display: none;
+    }
+    .md\:inline {
+      display: inline;
+    }
+    .md\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:col-span-4 {
+      grid-column: span 4 / span 4;
+    }
+    .lg\:col-span-5 {
+      grid-column: span 5 / span 5;
+    }
+    .lg\:col-span-7 {
+      grid-column: span 7 / span 7;
+    }
+    .lg\:col-span-8 {
+      grid-column: span 8 / span 8;
+    }
+    .lg\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .lg\:grid-cols-12 {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
+    .lg\:items-end {
+      align-items: flex-end;
+    }
+    .lg\:px-8 {
+      padding-inline: calc(var(--spacing) * 8);
+    }
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@keyframes ping {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+    }
+  }
+}
+</style>
+
+  <style>
+    /* Custom scrollbar & refined editorial styling */
+    body {
+      background-color: #FBF9F5;
+      color: #241811;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle paper grain overlay */
+    .paper-texture {
+      background-image: radial-gradient(rgba(36, 24, 17, 0.03) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Custom range slider for Brew Calculator */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #E8E0D2;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #D96B27;
+      height: 18px;
+      width: 18px;
+      border-radius: 50%;
+      border: 2px solid #FBF9F5;
+      box-shadow: 0 2px 6px rgba(217, 107, 39, 0.4);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background-color: #FF751F;
+    }
+
+    /* Hide scrollbar on filter pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes pulse-border {
+      0%, 100% { border-color: rgba(217, 107, 39, 0.9); }
+      50% { border-color: rgba(217, 107, 39, 0.35); }
+    }
+    .active-step-card {
+      animation: pulse-border 2s infinite;
+    }
+  </style>
+</head>
+<body class="paper-texture min-h-screen flex flex-col selection:bg-amber-craft/20 selection:text-espresso">
+  <noscript><div style="margin:16px;padding:16px;border:2px solid #D96B27;border-radius:16px;background:#FDF1E8;color:#241811;font:600 15px/1.5 system-ui">Trình xem hiện tại không chạy được JavaScript nên chưa hiện công thức. Hãy mở file bằng Safari hoặc Chrome (không dùng bản xem trước của Files, Zalo, Messenger hay Mail).</div></noscript>
+
+  <!-- TOP EDITORIAL MASTHEAD -->
+  <header class="sticky top-0 z-30 bg-paper/95 backdrop-blur-md border-b border-sand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand / Masthead -->
+      <button onclick="resetToHome()" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-espresso text-paper flex items-center justify-center shadow-sm group-hover:bg-amber-craft transition-colors">
+          <!-- Custom V60 Dripper SVG Icon -->
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 5h16l-5 11H9L4 5z"/>
+            <path d="M20 7.5a2.5 2.5 0 0 1 0 5h-1.8"/>
+            <path d="M7 19h10"/>
+            <path d="M12 16v3"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-serif font-bold text-lg sm:text-xl tracking-tight text-espresso leading-none">
+            Sổ Tay Pha Thủ Công
+          </span>
+          <span class="block text-[11px] uppercase tracking-[0.16em] text-muted font-medium mt-1">
+            Craft Coffee Brew Journal
+          </span>
+        </div>
+      </button>
+
+      <!-- Quick Search & Troubleshooting Quick Button -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-1 max-w-md justify-end">
+        <div class="relative flex-1 max-w-xs hidden sm:block">
+          <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input 
+            id="searchInput" 
+            type="text" 
+            placeholder="Tìm V60, 4:6, Moka, Phin..." 
+            class="w-full pl-9 pr-4 py-2 text-sm bg-cream/80 border border-sand rounded-full text-espresso placeholder:text-muted/70 focus:outline-none focus:border-amber-craft focus:bg-white transition-all"
+          />
+        </div>
+        <button 
+          onclick="toggleTroubleshootModal(true)" 
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-olive-light text-olive-craft border border-olive-craft/20 hover:bg-olive-craft hover:text-white transition-colors shrink-0"
+          title="Cẩm nang xử lý lỗi chiết xuất">
+          <i data-lucide="stethoscope" class="w-4 h-4"></i>
+          <span class="hidden md:inline">Chẩn đoán vị</span>
+          <span class="md:hidden">Lỗi vị</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Search Bar -->
+    <div class="sm:hidden px-4 pb-3">
+      <div class="relative">
+        <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+        <input 
+          id="searchInputMobile" 
+          type="text" 
+          placeholder="Tìm công thức, dụng cụ, hương vị..." 
+          class="w-full pl-9 pr-4 py-2 text-sm bg-cream border border-sand rounded-full text-espresso placeholder:text-muted/70 focus:outline-none focus:border-amber-craft focus:bg-white"
+        />
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+    
+    <!-- EDITORIAL INTRO & CATEGORY FILTER BAR -->
+    <section id="catalogHeader" class="mb-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-sand">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-amber-craft mb-2">
+            <span class="w-2 h-2 rounded-full bg-amber-craft"></span>
+            Cẩm Nang Chiết Xuất Specialty
+          </div>
+          <h1 class="font-serif text-3xl sm:text-4xl font-bold text-espresso tracking-tight leading-tight">
+            Nghệ thuật kiểm soát từng giọt cà phê.
+          </h1>
+          <p class="text-muted text-sm sm:text-base mt-2 leading-relaxed">
+            Chọn dụng cụ pha chế bên dưới để tùy chỉnh định lượng thông minh, theo dõi đồng hồ rót nước theo thời gian thực và tinh chỉnh hương vị chuẩn xác.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="categoryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 shrink-0">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- RECIPE CATALOG GRID -->
+    <section id="recipeGridSection">
+      <div id="recipeGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Recipe Cards injected via JS -->
+      </div>
+      <div id="emptyState" class="hidden text-center py-16 bg-cream/50 rounded-3xl border border-sand">
+        <i data-lucide="coffee" class="w-12 h-12 text-muted/50 mx-auto mb-3"></i>
+        <h3 class="font-serif text-xl font-semibold text-espresso">Không tìm thấy công thức phù hợp</h3>
+        <p class="text-sm text-muted mt-1">Thử tìm kiếm với từ khóa khác hoặc đặt lại bộ lọc danh mục.</p>
+        <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-full bg-espresso text-paper text-sm font-medium hover:bg-amber-craft transition-colors">
+          Xem tất cả công thức
+        </button>
+      </div>
+    </section>
+
+    <!-- RECIPE DETAIL & INTERACTIVE WORKBENCH (Hidden until a recipe is selected) -->
+    <section id="recipeDetailSection" class="hidden">
+      <!-- Breadcrumb / Back Navigation -->
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <button onclick="closeRecipeDetail()" class="inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-espresso transition-colors group">
+          <span class="w-8 h-8 rounded-full bg-cream border border-sand flex items-center justify-center group-hover:border-espresso transition-colors">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          </span>
+          <span>Quay lại danh mục dụng cụ</span>
+        </button>
+
+        <div class="flex items-center gap-2">
+          <span id="detailCategoryBadge" class="px-3 py-1 rounded-full text-xs font-semibold bg-cream text-roast border border-sand"></span>
+          <span id="detailDifficultyBadge" class="px-3 py-1 rounded-full text-xs font-semibold bg-olive-light text-olive-craft"></span>
+        </div>
+      </div>
+
+      <!-- Recipe Title & Editorial Summary -->
+      <div class="bg-white rounded-3xl border border-sand p-6 sm:p-8 shadow-editorial mb-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-8">
+            <div class="flex items-center gap-3 mb-3">
+              <div id="detailIconContainer" class="w-12 h-12 rounded-2xl bg-amber-light text-amber-craft flex items-center justify-center shrink-0"></div>
+              <div>
+                <p id="detailSubtitle" class="text-xs font-semibold uppercase tracking-widest text-amber-craft"></p>
+                <h2 id="detailTitle" class="font-serif text-2xl sm:text-4xl font-bold text-espresso leading-tight"></h2>
+              </div>
+            </div>
+            <p id="detailDescription" class="text-muted text-sm sm:text-base leading-relaxed mt-3"></p>
+            
+            <!-- Flavor Profile Tags -->
+            <div class="mt-4 flex flex-wrap items-center gap-2">
+              <span class="text-xs font-semibold text-roast mr-1">Đặc trưng hương vị:</span>
+              <div id="detailFlavorTags" class="flex flex-wrap gap-1.5"></div>
+            </div>
+          </div>
+
+          <!-- Key Technical Specs Summary Box -->
+          <div class="lg:col-span-4 bg-cream/70 rounded-2xl p-5 border border-sand space-y-3">
+            <div class="flex items-center justify-between text-sm border-b border-sand/80 pb-2.5">
+              <span class="text-muted flex items-center gap-2"><i data-lucide="scale" class="w-4 h-4 text-amber-craft"></i> Tỷ lệ chuẩn</span>
+              <span id="specRatio" class="font-mono font-bold text-espresso">1 : 16</span>
+            </div>
+            <div class="flex items-center justify-between text-sm border-b border-sand/80 pb-2.5">
+              <span class="text-muted flex items-center gap-2"><i data-lucide="thermometer" class="w-4 h-4 text-amber-craft"></i> Nhiệt độ nước</span>
+              <span id="specTemp" class="font-mono font-bold text-espresso">93°C</span>
+            </div>
+            <div class="flex items-center justify-between text-sm border-b border-sand/80 pb-2.5">
+              <span class="text-muted flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-amber-craft"></i> Tổng thời gian</span>
+              <span id="specTime" class="font-mono font-bold text-espresso">02:45</span>
+            </div>
+            <div class="text-sm pt-0.5">
+              <span class="text-muted flex items-center gap-2 mb-1"><i data-lucide="sparkles" class="w-4 h-4 text-amber-craft"></i> Cỡ xay khuyến nghị</span>
+              <div id="specGrind" class="font-semibold text-espresso text-xs sm:text-sm bg-white px-3 py-2 rounded-xl border border-sand"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TWO-COLUMN WORKBENCH: LEFT (CALCULATOR + EQUIPMENT + TIPS) | RIGHT (INTERACTIVE BREW TIMER & STEPS) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- LEFT COLUMN (5 cols): Smart Brew Calculator & Equipment -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- SMART BREW CALCULATOR -->
+          <div class="bg-white rounded-3xl border border-sand p-6 shadow-editorial">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-espresso text-paper flex items-center justify-center">
+                  <i data-lucide="calculator" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-bold text-espresso">Tính Định Lượng</h3>
+                  <p class="text-xs text-muted">Tự động quy đổi theo tỷ lệ chuẩn</p>
+                </div>
+              </div>
+              <button onclick="resetCalculatorToDefault()" class="text-xs font-medium text-amber-craft hover:underline">
+                Mặc định
+              </button>
+            </div>
+
+            <!-- Cup Presets -->
+            <div id="cupPresetWrap" class="mb-5">
+              <label class="block text-xs font-semibold uppercase tracking-wider text-muted mb-2">Chọn nhanh theo số cốc</label>
+              <div class="grid grid-cols-4 gap-2" id="cupPresetButtons">
+                <button onclick="setByCups(1)" data-cups="1" class="cup-btn py-2 px-2 rounded-xl border border-sand text-xs font-semibold text-roast hover:border-amber-craft transition-all">1 Cốc</button>
+                <button onclick="setByCups(2)" data-cups="2" class="cup-btn py-2 px-2 rounded-xl border border-sand text-xs font-semibold text-roast hover:border-amber-craft transition-all">2 Cốc</button>
+                <button onclick="setByCups(3)" data-cups="3" class="cup-btn py-2 px-2 rounded-xl border border-sand text-xs font-semibold text-roast hover:border-amber-craft transition-all">3 Cốc</button>
+                <button onclick="setByCups(4)" data-cups="4" class="cup-btn py-2 px-2 rounded-xl border border-sand text-xs font-semibold text-roast hover:border-amber-craft transition-all">4 Cốc</button>
+              </div>
+            </div>
+
+            <!-- Coffee & Water Interactive Inputs -->
+            <div class="space-y-4 bg-cream/60 p-4 rounded-2xl border border-sand">
+              <!-- Coffee Dose Input -->
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="coffeeInput" class="text-xs font-semibold text-roast flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-espresso"></span> Lượng cà phê hạt (Dose)
+                  </label>
+                  <div class="flex items-center gap-1 bg-white border border-sand rounded-lg px-2 py-1">
+                    <input id="coffeeInput" type="number" step="0.5" min="5" max="200" class="w-16 text-right font-mono font-bold text-sm text-espresso focus:outline-none" />
+                    <span class="text-xs font-mono text-muted">g</span>
+                  </div>
+                </div>
+                <input id="coffeeSlider" type="range" min="8" max="100" step="0.5" class="w-full" />
+              </div>
+
+              <!-- Water / Ice Output Input -->
+              <div class="pt-2 border-t border-sand/80">
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="waterInput" id="waterInputLabel" class="text-xs font-semibold text-roast flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-amber-craft"></span> Tổng lượng nước (Yield)
+                  </label>
+                  <div class="flex items-center gap-1 bg-white border border-sand rounded-lg px-2 py-1">
+                    <input id="waterInput" type="number" step="5" min="30" max="3000" class="w-16 text-right font-mono font-bold text-sm text-espresso focus:outline-none" />
+                    <span class="text-xs font-mono text-muted">ml</span>
+                  </div>
+                </div>
+                <input id="waterSlider" type="range" min="50" max="1500" step="5" class="w-full" />
+              </div>
+
+              <!-- Special Ice Split Display (Only visible for Japanese Iced Coffee) -->
+              <div id="iceSplitBox" class="hidden pt-3 border-t border-sand/80">
+                <div class="grid grid-cols-2 gap-2 text-center">
+                  <div class="bg-white p-2.5 rounded-xl border border-sand">
+                    <span class="block text-[11px] text-muted">Nước nóng pha (60%)</span>
+                    <span id="hotWaterAmount" class="font-mono font-bold text-base text-amber-craft">180 ml</span>
+                  </div>
+                  <div class="bg-white p-2.5 rounded-xl border border-sand">
+                    <span class="block text-[11px] text-muted">Đá viên trong bình (40%)</span>
+                    <span id="iceAmount" class="font-mono font-bold text-base text-sky-700">120 g</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="calcNoteBox" class="hidden pt-3 border-t border-sand/80 text-xs text-roast leading-relaxed"></div>
+
+              <!-- Ratio Adjuster -->
+              <div class="pt-2 border-t border-sand/80 flex items-center justify-between">
+                <span class="text-xs text-muted">Tỷ lệ pha (1g cà phê : X ml nước)</span>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="adjustRatio(-0.5)" class="w-7 h-7 rounded-lg bg-white border border-sand text-espresso font-bold hover:border-amber-craft">-</button>
+                  <span id="calculatorRatioDisplay" class="font-mono font-bold text-xs px-2 text-espresso">1 : 16</span>
+                  <button onclick="adjustRatio(0.5)" class="w-7 h-7 rounded-lg bg-white border border-sand text-espresso font-bold hover:border-amber-craft">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- REQUIRED EQUIPMENT LIST -->
+          <div class="bg-white rounded-3xl border border-sand p-6 shadow-editorial">
+            <h3 class="font-serif text-xl font-bold text-espresso mb-3 flex items-center gap-2">
+              <i data-lucide="wrench" class="w-5 h-5 text-amber-craft"></i>
+              Dụng cụ cần chuẩn bị
+            </h3>
+            <ul id="equipmentList" class="space-y-2.5 text-sm text-roast">
+              <!-- Populated via JS -->
+            </ul>
+          </div>
+
+          <!-- TROUBLESHOOTING / BREW TIPS FOR THIS METHOD -->
+          <div class="bg-olive-light/60 rounded-3xl border border-olive-craft/20 p-6">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif text-xl font-bold text-espresso flex items-center gap-2">
+                <i data-lucide="lightbulb" class="w-5 h-5 text-olive-craft"></i>
+                Mẹo & Xử lý lỗi chiết xuất
+              </h3>
+            </div>
+            <div id="methodTipsList" class="space-y-3 text-sm">
+              <!-- Populated via JS -->
+            </div>
+            <button onclick="toggleTroubleshootModal(true)" class="mt-4 w-full py-2.5 px-4 rounded-xl bg-white border border-olive-craft/30 text-olive-craft font-semibold text-xs hover:bg-olive-craft hover:text-white transition-colors flex items-center justify-center gap-2">
+              <i data-lucide="compass" class="w-4 h-4"></i>
+              Mở La Bàn Chẩn Đoán Hương Vị Chi Tiết
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (7 cols): INTERACTIVE BREW TIMER & STEP-BY-STEP GUIDE -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- STICKY / PROMINENT BREW TIMER CONSOLE -->
+          <div class="bg-espresso text-paper rounded-3xl p-6 sm:p-7 shadow-editorial relative overflow-hidden">
+            <!-- Subtle decorative circle -->
+            <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-amber-craft/10 pointer-events-none"></div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 relative z-10">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-amber-bright mb-1">
+                  <span id="timerStatusDot" class="w-2 h-2 rounded-full bg-stone-400"></span>
+                  <span id="timerStatusText">Sẵn sàng chiết xuất</span>
+                </div>
+                <div class="flex items-baseline gap-3">
+                  <span id="timerDisplay" class="font-mono text-5xl sm:text-6xl font-bold tracking-tight text-white">00:00</span>
+                  <span id="timerTotalTarget" class="font-mono text-base text-stone-400">/ 02:45</span>
+                </div>
+              </div>
+
+              <!-- Timer Controls -->
+              <div class="flex items-center gap-2.5">
+                <button 
+                  id="timerStartPauseBtn" 
+                  onclick="toggleTimer()" 
+                  class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-craft hover:bg-amber-bright text-white font-semibold text-sm shadow-lg shadow-amber-craft/30 transition-all active:scale-95">
+                  <i id="timerPlayIcon" data-lucide="play" class="w-4 h-4 fill-current"></i>
+                  <span id="timerPlayLabel">Bắt đầu pha</span>
+                </button>
+                <button 
+                  onclick="resetTimer()" 
+                  class="p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-paper transition-colors" 
+                  title="Đặt lại đồng hồ">
+                  <i data-lucide="rotate-ccw" class="w-5 h-5"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Active Step Banner inside Timer -->
+            <div class="mt-5 pt-4 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 relative z-10">
+              <div class="flex-1">
+                <span class="text-[11px] uppercase tracking-wider text-stone-400 block">Bước hiện tại:</span>
+                <p id="activeStepHeadline" class="font-medium text-sm sm:text-base text-amber-100 mt-0.5">
+                  Nhấn "Bắt đầu pha" để đồng hồ dẫn hướng từng mốc rót nước.
+                </p>
+              </div>
+              <div id="liveWaterTargetBadge" class="shrink-0 bg-white/10 px-3.5 py-2 rounded-xl border border-white/10 text-right">
+                <span class="block text-[10px] uppercase tracking-wider text-stone-300">Mục tiêu trên cân</span>
+                <span id="liveTargetWeight" class="font-mono font-bold text-lg text-amber-bright">0 g</span>
+              </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="mt-4 w-full h-2 bg-white/10 rounded-full overflow-hidden">
+              <div id="timerProgressBar" class="h-full bg-gradient-to-r from-amber-craft to-amber-bright transition-all duration-300 rounded-full" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- STEP-BY-STEP POURING & BREWING TIMELINE -->
+          <div class="bg-white rounded-3xl border border-sand p-6 sm:p-8 shadow-editorial">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-espresso">Quy trình pha từng bước</h3>
+                <p class="text-xs sm:text-sm text-muted mt-0.5">Khối lượng nước từng lần rót tự động cập nhật theo bảng tính định lượng</p>
+              </div>
+              <span id="stepCountBadge" class="px-3 py-1 rounded-full bg-cream border border-sand text-xs font-mono font-semibold text-roast"></span>
+            </div>
+
+            <div id="stepsTimelineContainer" class="space-y-4">
+              <!-- Steps injected dynamically via JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-sand bg-cream/60 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div class="flex items-center gap-2">
+        <span class="font-serif font-bold text-sm text-espresso">Sổ Tay Pha Cà Phê Thủ Công</span>
+        <span>•</span>
+        <span>Dành cho cộng đồng yêu Specialty Coffee Việt Nam</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button onclick="toggleTroubleshootModal(true)" class="hover:text-amber-craft underline">Cẩm nang xử lý lỗi chiết xuất</button>
+        <span>•</span>
+        <span>Chạy hoàn toàn offline</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EXTRACTION TROUBLESHOOTING MODAL (La Bàn Chẩn Đoán Hương Vị) -->
+  <div id="troubleshootModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm">
+    <div class="bg-paper border border-sand rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative">
+      <button onclick="toggleTroubleshootModal(false)" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream border border-sand flex items-center justify-center text-espresso hover:bg-espresso hover:text-white transition-colors">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-olive-craft mb-2">
+        <i data-lucide="compass" class="w-4 h-4"></i>
+        Coffee Compass
+      </div>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-espresso">La Bàn Chẩn Đoán Lỗi Chiết Xuất</h2>
+      <p class="text-sm text-muted mt-1.5">Nếm thử ly cà phê của bạn và chọn cảm giác vị nổi bật nhất để biết cách hiệu chỉnh cho lần pha tiếp theo.</p>
+
+      <div class="mt-6 space-y-4">
+        <!-- Under-extraction -->
+        <div class="p-5 rounded-2xl bg-amber-light/70 border border-amber-craft/25">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-craft"></span>
+              1. Chua gắt, mặn, nhạt nhẽo & hậu vị ngắn
+            </h3>
+            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-amber-craft border border-amber-craft/20">
+              Under-extracted (Chiết xuất thiếu)
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-roast mb-3">Nước đi qua bột cà phê quá nhanh hoặc chưa đủ năng lượng để hòa tan các hợp chất đường và vị ngọt cân bằng.</p>
+          <div class="bg-white/90 rounded-xl p-3.5 border border-sand text-xs sm:text-sm space-y-1.5">
+            <p class="font-semibold text-espresso">Cách khắc phục (Ưu tiên từ trên xuống):</p>
+            <ul class="list-disc list-inside text-roast space-y-1">
+              <li><strong>Xay mịn hơn:</strong> Tăng diện tích tiếp xúc và làm chậm dòng chảy.</li>
+              <li><strong>Tăng nhiệt độ nước:</strong> Đặc biệt với cà phê rang sáng (Light roast), dùng nước 93°C–96°C.</li>
+              <li><strong>Kéo dài thời gian ngâm / khuấy nhẹ (Swirl):</strong> Giúp chiết xuất đồng đều hơn.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Over-extraction -->
+        <div class="p-5 rounded-2xl bg-cream border border-sand">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-espresso"></span>
+              2. Đắng gắt, chát khô lưỡi (astringent), rỗng vị
+            </h3>
+            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-espresso border border-sand">
+              Over-extracted (Chiết xuất quá mức)
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-roast mb-3">Các hợp chất gỗ thực vật (tannin) bị hòa tan quá nhiều do bột quá mịn, nước quá nóng hoặc ngâm quá lâu.</p>
+          <div class="bg-white rounded-xl p-3.5 border border-sand text-xs sm:text-sm space-y-1.5">
+            <p class="font-semibold text-espresso">Cách khắc phục (Ưu tiên từ trên xuống):</p>
+            <ul class="list-disc list-inside text-roast space-y-1">
+              <li><strong>Xay thô hơn:</strong> Giảm ma sát, giúp nước thoát nhanh hơn và hạn chế nghẽn giấy lọc.</li>
+              <li><strong>Hạ nhiệt độ nước:</strong> Với cà phê rang vừa đến đậm (Medium/Dark), hạ xuống 86°C–90°C.</li>
+              <li><strong>Giảm khuấy đảo (Agitation):</strong> Rót nước nhẹ nhàng, thấp tay và không khuấy mạnh.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Channeling -->
+        <div class="p-5 rounded-2xl bg-olive-light/70 border border-olive-craft/25">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-olive-craft"></span>
+              3. Vừa chua gắt vừa đắng chát lẫn lộn
+            </h3>
+            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-olive-craft border border-olive-craft/20">
+              Channeling (Nước chảy theo rãnh tắt)
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-roast mb-3">Nước tìm đường tắt xuyên qua một khe hở trong bánh cà phê (vùng đó bị quá chiết xuất, còn vùng xung quanh bị thiếu chiết xuất).</p>
+          <div class="bg-white/90 rounded-xl p-3.5 border border-sand text-xs sm:text-sm space-y-1.5">
+            <p class="font-semibold text-espresso">Cách khắc phục:</p>
+            <ul class="list-disc list-inside text-roast space-y-1">
+              <li><strong>Giai đoạn Bloom kỹ lưỡng:</strong> Đảm bảo toàn bộ bột cà phê được làm ướt đều trong 30–45 giây đầu.</li>
+              <li><strong>Làm phẳng bề mặt bột:</strong> Lắc nhẹ phễu (Rao Spin) sau khi rót bloom và lần rót cuối.</li>
+              <li><strong>Kiểm tra chất lượng máy xay:</strong> Bột xay quá nhiều mạt mịn (fines) dễ gây bít tắc cục bộ.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION DATA & LOGIC -->
+  <script>
+
+    // Bộ icon SVG nội bộ (thay Lucide CDN) — chạy offline
+    const ICON_PATHS = {
+      search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+      x:'<path d="M18 6 6 18M6 6l12 12"/>',
+      play:'<path d="M6 4v16l14-8z"/>',
+      pause:'<path d="M8 4v16M16 4v16"/>',
+      'rotate-ccw':'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+      'arrow-left':'<path d="M19 12H5M12 19l-7-7 7-7"/>',
+      'arrow-right':'<path d="M5 12h14M12 5l7 7-7 7"/>',
+      'check-circle-2':'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+      coffee:'<path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2"/><path d="M7 3v2M11 3v2"/>',
+      filter:'<path d="M4 5h16l-5 11H9z"/><path d="M12 16v3M8 19h8"/>',
+      sliders:'<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>',
+      snowflake:'<path d="M12 3v18M4 7.5l16 9M4 16.5l16-9"/>',
+      layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+      flame:'<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',
+      'arrow-down-circle':'<circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 13l4 4 4-4"/>',
+      cylinder:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M12 3v11M9 14h6"/>',
+      'glass-water':'<path d="M6 3h12l-1.5 17a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z"/><path d="M7 10c2 1 3-1 5 0s3 1 5 0"/>',
+      stethoscope:'<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="11" r="2"/>',
+      compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+      wrench:'<path d="M14.5 6.5a4 4 0 0 0 5 5L10 21a2.1 2.1 0 0 1-3-3z"/><path d="M14 7l3-3"/>',
+      lightbulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.800 1-2.500A6 6 0 0 0 12 3z"/>',
+      calculator:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/>',
+      scale:'<path d="M12 3v18M6 21h12"/><path d="M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
+      thermometer:'<path d="M14 14.8V5a2 2 0 0 0-4 0v9.800a4 4 0 1 0 4 0z"/>',
+      clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      sparkles:'<path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/><path d="M19 17v4M17 19h4"/>'
+    };
+    window.lucide = {
+      createIcons() {
+        document.querySelectorAll('[data-lucide]').forEach(el => {
+          const name = el.getAttribute('data-lucide');
+          const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+          svg.setAttribute('viewBox','0 0 24 24');
+          svg.setAttribute('fill', name === 'play' ? 'currentColor' : 'none');
+          svg.setAttribute('stroke','currentColor');
+          svg.setAttribute('stroke-width','1.8');
+          svg.setAttribute('stroke-linecap','round');
+          svg.setAttribute('stroke-linejoin','round');
+          svg.setAttribute('data-lucide', name);
+          if (el.id) svg.id = el.id;
+          const cls = (el.getAttribute('class') || '').replace(/\bfill-current\b/,'');
+          svg.setAttribute('class', cls);
+          svg.innerHTML = ICON_PATHS[name] || ICON_PATHS.coffee;
+          el.replaceWith(svg);
+        });
+      }
+    };
+
+    // =========================================================================
+    // 1. CƠ SỞ DỮ LIỆU CÔNG THỨC PHA CHẾ THỦ CÔNG (SPECIALTY COFFEE RECIPES)
+    // =========================================================================
+    const RECIPES = [
+      {
+        id: 'v60-standard',
+        title: 'Hario V60 — Tiêu Chuẩn',
+        subtitle: 'Single Cup Pour-over',
+        category: 'Pour-over',
+        difficulty: 'Cơ bản',
+        icon: 'filter',
+        defaultCoffee: 15,
+        defaultRatio: 16, // 1:16 -> 240ml
+        cupSizeMl: 240,
+        temp: '92°C – 94°C',
+        grind: 'Trung bình mịn (Medium-Fine) • ~550–650 µm (như muối tinh hạt vừa)',
+        totalSeconds: 165, // 02:45
+        flavors: ['Sáng vị hoa quả', 'Hậu ngọt thanh', 'Cấu trúc sạch (Clean body)'],
+        description: 'Phương pháp pha nhỏ giọt hình nón 60° kinh điển với các đường gân xoắn ốc giúp thoát khí tối đa, tôn vinh trọn vẹn hương hoa và vị chua thanh tự nhiên của hạt Arabica rang sáng.',
+        equipment: [
+          'Phễu lọc Hario V60 (size 01 hoặc 02) & giấy lọc V60',
+          'Ấm rót cổ ngỗng (Gooseneck Kettle) kiểm soát dòng chảy',
+          'Cân tiểu ly điện tử có độ chính xác 0.1g & đồng hồ bấm giờ',
+          'Bình hứng (Server) hoặc cốc sứ chịu nhiệt',
+          'Máy xay cà phê lưỡi nón/phẳng chất lượng tốt'
+        ],
+        tips: [
+          {
+            title: 'Tráng giấy lọc trước khi pha',
+            detail: 'Luôn rót nước nóng tráng đều giấy lọc để khử mùi giấy và làm ấm phễu/bình chứa, sau đó đổ bỏ phần nước tráng này.'
+          },
+          {
+            title: 'Tạo hố trũng nhỏ giữa bề mặt bột',
+            detail: 'Dùng ngón tay hoặc thìa tạo một vết lõm nhẹ ở tâm trước khi Bloom giúp nước thấm sâu tới đáy chóp nón.'
+          },
+          {
+            title: 'Lắc nhẹ (Swirl) sau lần rót cuối',
+            detail: 'Xoay tròn nhẹ phễu V60 ở mốc 01:45 để kéo toàn bộ bột bám thành giấy xuống đáy, tạo bề mặt bã phẳng lì.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 45,
+            title: 'Giai đoạn Ủ (Blooming)',
+            waterRatioOfTotal: 0.20, // 20% lượng nước (~48ml cho 240ml)
+            note: 'Rót xoắn ốc từ tâm ra ngoài trong 10 giây đầu để làm ướt đều toàn bộ bột cà phê. Lắc nhẹ phễu để khí CO2 thoát hết.'
+          },
+          {
+            startSec: 45,
+            endSec: 75,
+            title: 'Lần rót chính thứ 1 (Tạo nền chiết xuất)',
+            waterRatioOfTotal: 0.60, // Đạt 60% tổng nước (~144ml)
+            note: 'Rót dòng nước đều, ổn định theo vòng tròn đồng tâm từ giữa ra cách mép giấy 1cm. Giữ vòi ấm cách mặt nước 3–5cm.'
+          },
+          {
+            startSec: 75,
+            endSec: 110,
+            title: 'Lần rót thứ 2 (Hoàn thiện vị ngọt)',
+            waterRatioOfTotal: 1.00, // Đạt 100% tổng nước (240ml)
+            note: 'Khi mực nước hạ xuống còn cách bề mặt bột khoảng 1cm, rót nốt lượng nước còn lại theo vòng tròn nhẹ nhàng để cân bằng vị ngọt.'
+          },
+          {
+            startSec: 110,
+            endSec: 165,
+            title: 'Lắc nhẹ & Rút cạn (Drawdown)',
+            waterRatioOfTotal: 1.00,
+            note: 'Cầm cổ phễu lắc nhẹ 2 vòng cho phẳng bề mặt bã. Chờ nước rút hết hoàn toàn ở mốc 02:30 – 02:45 rồi nhấc phễu ra.'
+          }
+        ]
+      },
+      {
+        id: 'v60-46',
+        title: 'Hario V60 — Công Thức 4:6',
+        subtitle: 'Tetsu Kasuya World Brewers Cup',
+        category: 'Pour-over',
+        difficulty: 'Trung cấp',
+        icon: 'sliders',
+        defaultCoffee: 20,
+        defaultRatio: 15, // 1:15 -> 300ml
+        cupSizeMl: 300,
+        temp: '90°C – 93°C',
+        grind: 'Thô (Medium-Coarse đến Coarse) • ~800–1000 µm (như muối biển)',
+        totalSeconds: 210, // 03:30
+        flavors: ['Đậm đà (Full body)', 'Ngọt sâu', 'Dễ tùy biến chua / ngọt'],
+        description: 'Công thức vô địch World Brewers Cup của Tetsu Kasuya. Chia tổng lượng nước thành 40% đầu (2 lần rót quyết định cân bằng chua - ngọt) và 60% sau (3 lần rót quyết định độ đậm nhạt), sử dụng cỡ xay thô.',
+        equipment: [
+          'Phễu lọc Hario V60 & giấy lọc',
+          'Ấm rót cổ ngỗng',
+          'Cân điện tử có đồng hồ bấm giờ',
+          'Bình chứa cà phê'
+        ],
+        tips: [
+          {
+            title: 'Cách chỉnh vị Chua / Ngọt ở 40% đầu',
+            detail: 'Mốc cân bằng là 60ml + 60ml (cho 300ml). Muốn ngọt hơn: rót lần 1 nhỏ hơn lần 2 (ví dụ 50 + 70). Muốn chua sáng hơn: rót lần 1 lớn hơn lần 2 (70 + 50).'
+          },
+          {
+            title: 'Giữ nhịp 45 giây giữa các lần rót',
+            detail: 'Mỗi lần rót cách nhau 45 giây (0:00, 0:45, 1:30, 2:15, 3:00). Nếu nước rút quá nhanh hoặc quá chậm, hãy chỉnh cỡ xay cho khớp nhịp này.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 45,
+            title: 'Lần rót 1 (40% đầu — Tạo nền chua/ngọt)',
+            waterRatioOfTotal: 0.20, // 60ml trên 300ml (mốc cân bằng 60 + 60)
+            note: 'Rót 60 ml trong khoảng 10 giây, theo vòng tròn để làm ướt đều bột. Nước thường rút hết quanh giây 45; nếu nhanh hơn hoặc chậm hơn nhiều, hãy chỉnh cỡ xay thay vì đổi nhịp rót.'
+          },
+          {
+            startSec: 45,
+            endSec: 90,
+            title: 'Lần rót 2 (40% đầu — Cân bằng vị ngọt)',
+            waterRatioOfTotal: 0.40, // ~120ml trên 300ml
+            note: 'Đúng giây 45, rót thêm 60 ml để đạt 40% tổng lượng nước. Hai lần rót đầu định hình độ chua và độ ngọt.'
+          },
+          {
+            startSec: 90,
+            endSec: 135,
+            title: 'Lần rót 3 (60% sau — Tăng cường độ đậm)',
+            waterRatioOfTotal: 0.60, // ~180ml
+            note: 'Đúng giây 90, rót tiếp 20% tổng lượng nước (60 ml) theo vòng xoắn ốc từ tâm ra ngoài.'
+          },
+          {
+            startSec: 135,
+            endSec: 180,
+            title: 'Lần rót 4 (60% sau — Phát triển hậu vị)',
+            waterRatioOfTotal: 0.80, // ~240ml
+            note: 'Đúng giây 135, rót thêm 20% lượng nước. Giữ dòng chảy ổn định, tránh xối thẳng vào giấy lọc.'
+          },
+          {
+            startSec: 180,
+            endSec: 210,
+            title: 'Lần rót 5 & Hoàn tất chiết xuất',
+            waterRatioOfTotal: 1.00, // 300ml
+            note: 'Đúng giây 180, rót nốt 20% lượng nước cuối. Nước nên rút hết quanh mốc 03:30 thì nhấc phễu ra.'
+          }
+        ]
+      },
+      {
+        id: 'v60-iced',
+        title: 'V60 Pha Lạnh (Japanese Iced)',
+        subtitle: 'Flash-Chilled Pour-over',
+        category: 'Pour-over',
+        difficulty: 'Trung cấp',
+        icon: 'snowflake',
+        defaultCoffee: 20,
+        defaultRatio: 15, // 1:15 -> 300g (180ml nước nóng + 120g đá)
+        isIced: true,
+        hotWaterFraction: 0.60,
+        cupSizeMl: 300,
+        temp: '93°C – 95°C',
+        grind: 'Mịn vừa (Fine-Medium) • ~480–550 µm (mịn hơn V60 nóng 1-2 nấc)',
+        totalSeconds: 150, // 02:30
+        flavors: ['Tươi mát bùng nổ', 'Hương hoa trái rõ nét', 'Không bị oxy hóa'],
+        description: 'Chiết xuất cà phê nóng trực tiếp lên đá viên (60% nước nóng : 40% đá). Đá tan ngay lập tức khóa chặt các hợp chất hương thơm dễ bay hơi, mang lại ly cà phê đá sảng khoái vượt trội.',
+        equipment: [
+          'Phễu Hario V60 & giấy lọc',
+          'Bình hứng chứa sẵn 40% lượng đá viên sạch (đá già lâu tan)',
+          'Ấm rót cổ ngỗng & cân tiểu ly'
+        ],
+        tips: [
+          {
+            title: 'Tại sao phải xay mịn hơn V60 thường?',
+            detail: 'Vì bạn chỉ dùng 60% lượng nước nóng để chiết xuất toàn bộ lượng cà phê, xay mịn hơn giúp tăng kháng lực và chiết xuất đủ độ đậm trước khi đá tan.'
+          },
+          {
+            title: 'Dùng đá viên đặc (đá già)',
+            detail: 'Đá viên to, đặc giúp làm lạnh sốc cà phê mà không làm loãng quá nhanh sau khi pha xong.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 40,
+            title: 'Chuẩn bị đá & Ủ Bloom bằng nước nóng',
+            waterRatioOfTotal: 0.25, // 25% của phần nước nóng (~45ml)
+            note: 'Cân đúng 40% đá viên vào bình hứng. Đặt phễu V60 lên trên, rót 25% lượng nước nóng để Bloom trong 40 giây.'
+          },
+          {
+            startSec: 40,
+            endSec: 80,
+            title: 'Rót chính lần 1 (Chiết xuất tập trung)',
+            waterRatioOfTotal: 0.65, // 65% phần nước nóng (~117ml)
+            note: 'Rót chậm theo vòng tròn nhỏ ở vùng trung tâm để tận dụng tối đa nhiệt lượng từ lượng nước nóng ít ỏi.'
+          },
+          {
+            startSec: 80,
+            endSec: 115,
+            title: 'Rót hoàn thiện phần nước nóng',
+            waterRatioOfTotal: 1.00, // 100% phần nước nóng (~180ml)
+            note: 'Rót nốt phần nước nóng còn lại. Từng giọt cà phê nóng hổi rơi xuống sẽ làm tan chảy vừa đủ lớp đá bên dưới.'
+          },
+          {
+            startSec: 115,
+            endSec: 150,
+            title: 'Rút cạn & Lắc đều bình đá',
+            waterRatioOfTotal: 1.00,
+            note: 'Chờ rút hết nước ở 02:30, nhấc phễu ra và xoay tròn bình hứng 5–10 giây để cà phê lạnh sâu đồng đều trước khi rót ra ly.'
+          }
+        ]
+      },
+      {
+        id: 'kalita-wave',
+        title: 'Kalita Wave (Đáy Phẳng)',
+        subtitle: 'Flat-Bottom Dripper',
+        category: 'Pour-over',
+        difficulty: 'Cơ bản',
+        icon: 'layers',
+        defaultCoffee: 18,
+        defaultRatio: 16, // 1:16 -> 288ml
+        cupSizeMl: 288,
+        temp: '92°C – 94°C',
+        grind: 'Trung bình (Medium) • ~650–720 µm (như cát mịn)',
+        totalSeconds: 180, // 03:00
+        flavors: ['Cân bằng tròn trịa', 'Ngọt caramel', 'Ít lỗi chiết xuất'],
+        description: 'Thiết kế đáy phẳng với 3 lỗ thoát nhỏ và giấy lọc gợn sóng 20 nếp gấp giúp hạn chế thất thoát nhiệt và tạo lớp đệm nước đồng đều, cho ra ly cà phê ngọt ngào và ổn định.',
+        equipment: [
+          'Phễu lọc Kalita Wave 155 hoặc 185 & giấy lọc Wave',
+          'Ấm rót cổ ngỗng',
+          'Cân điện tử & bình hứng'
+        ],
+        tips: [
+          {
+            title: 'Tráng giấy lọc nhẹ nhàng ở giữa',
+            detail: 'Khi tráng nước nóng cho giấy Kalita Wave, rót vào phần đáy phẳng trước để không làm bẹp các nếp sóng giữ nhiệt xung quanh.'
+          },
+          {
+            title: 'Duy trì mực nước ổn định (Pulse Pouring)',
+            detail: 'Rót chia nhiều nhịp nhỏ giúp bánh cà phê đáy phẳng luôn ngập đều, tránh hiện tượng nước thoát lệch.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 40,
+            title: 'Ủ Bloom làm ướt bánh cà phê',
+            waterRatioOfTotal: 0.18, // ~50ml
+            note: 'Rót nhẹ theo vòng tròn từ tâm ra rìa bánh cà phê. Đợi 40 giây cho khí CO2 thoát đều.'
+          },
+          {
+            startSec: 40,
+            endSec: 85,
+            title: 'Lần rót 1 (Nâng mực nước ổn định)',
+            waterRatioOfTotal: 0.55, // ~158ml
+            note: 'Rót xoắn ốc đều tay cho đến khi mực nước dâng lên khoảng 2/3 chiều cao phễu.'
+          },
+          {
+            startSec: 85,
+            endSec: 130,
+            title: 'Lần rót 2 (Duy trì áp suất thủy tĩnh)',
+            waterRatioOfTotal: 0.85, // ~245ml
+            note: 'Khi nước hạ xuống một nửa, rót tiếp theo vòng tròn đồng tâm để duy trì dòng chiết xuất ngọt.'
+          },
+          {
+            startSec: 130,
+            endSec: 180,
+            title: 'Lần rót cuối & Rút cạn',
+            waterRatioOfTotal: 1.00, // 288ml
+            note: 'Rót nốt lượng nước còn lại vào vùng trung tâm để gom bã cà phê phẳng đẹp ở đáy phễu. Hoàn tất lúc 03:00.'
+          }
+        ]
+      },
+      {
+        id: 'moka-pot',
+        title: 'Moka Pot (Ấm Bialetti)',
+        subtitle: 'Stovetop Espresso Maker',
+        category: 'Áp suất & Bếp',
+        difficulty: 'Trung cấp',
+        icon: 'flame',
+        defaultCoffee: 15,
+        defaultRatio: 9, // ~135ml nước, dưới van an toàn của ấm 3 cup
+        cupSizeMl: 135,
+        hideCups: true,
+        calcNote: 'Moka Pot có dung tích cố định: cho bột đầy phễu (gạt phẳng, không nén) và đổ nước đến ngay dưới van an toàn. Ấm 3 cup khoảng 15–17 g bột và 130–135 ml nước, thu được ~100 ml cà phê. Đừng nhân theo số cốc.',
+        temp: '85°C – 90°C (Nước đun sẵn)',
+        grind: 'Mịn (Fine) • ~380–450 µm (thô hơn Espresso máy một chút, mịn hơn V60)',
+        totalSeconds: 180, // 03:00 tính từ lúc đặt lên bếp với nước nóng
+        flavors: ['Đậm đặc mạnh mẽ', 'Hương socola & hạt rang', 'Body dày, hậu vị kéo dài'],
+        description: 'Kỹ thuật pha Moka Pot chuẩn Ý hiện đại: đổ sẵn nước nóng vào khoang dưới và kiểm soát lửa cực nhỏ giúp cà phê không bị cháy khét, giữ vị ngọt dày dặn, đậm đà gần với Espresso (không tạo crema thật).',
+        equipment: [
+          'Ấm Moka Pot (Bialetti Moka Express / Venus / Induction 3-cup)',
+          'Bếp gas mini, bếp hồng ngoại hoặc bếp từ (tùy dòng ấm)',
+          'Khăn lạnh hoặc bát nước mát để ngắt nhiệt tức thì',
+          'Cân tiểu ly & ấm đun nước sôi sẵn'
+        ],
+        tips: [
+          {
+            title: 'KHÔNG nén chặt bột cà phê (Do not tamp)',
+            detail: 'Chỉ gạt phẳng mặt phễu chứa bột. Nén chặt sẽ tạo áp suất quá lớn làm cà phê bị khét hoặc kẹt van an toàn.'
+          },
+          {
+            title: 'Mở nắp ấm khi đun để quan sát dòng chảy',
+            detail: 'Mở nắp giúp bạn thấy chính xác khoảnh khắc cà phê chuyển sang màu vàng mật ong nhạt và sủi bọt để nhấc khỏi bếp kịp lúc.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 30,
+            title: 'Đổ nước nóng sẵn & Lắp ấm',
+            waterRatioOfTotal: 1.00,
+            note: 'Rót nước nóng ~85°C vào khoang dưới đến ngay dưới van an toàn. Đặt phễu bột gạt phẳng vào, dùng khăn khô lót tay vặn chặt thân ấm.'
+          },
+          {
+            startSec: 30,
+            endSec: 120,
+            title: 'Đun lửa nhỏ nhất & Mở nắp quan sát',
+            waterRatioOfTotal: 1.00,
+            note: 'Đặt lên bếp ở mức lửa/nhiệt thấp nhất. Mở nắp trên để theo dõi ống dẫn trung tâm. Cà phê sẽ bắt đầu rỉ ra từ từ ở khoảng giây 90–120.'
+          },
+          {
+            startSec: 120,
+            endSec: 155,
+            title: 'Chiết xuất dòng chảy màu hạt dẻ',
+            waterRatioOfTotal: 1.00,
+            note: 'Cà phê chảy đều, sánh mịn màu nâu hạt dẻ. Nếu dòng chảy phun mạnh quá nhanh, hãy nhấc ấm cao khỏi mặt bếp vài giây để giảm áp.'
+          },
+          {
+            startSec: 155,
+            endSec: 180,
+            title: 'Ngắt nhiệt ngay khi sủi bọt vàng nhạt',
+            waterRatioOfTotal: 1.00,
+            note: 'Ngay khi dòng chảy chuyển màu vàng mật ong và bắt đầu sủi bọt khí (gurgling), nhấc ấm khỏi bếp và nhúng đáy ấm vào khăn lạnh để dừng chiết xuất ngay lập tức!'
+          }
+        ]
+      },
+      {
+        id: 'vietnamese-phin',
+        title: 'Phin Cà Phê Việt Nam',
+        subtitle: 'Traditional Vietnamese Drip',
+        category: 'Truyền thống',
+        difficulty: 'Cơ bản',
+        icon: 'coffee',
+        defaultCoffee: 25,
+        defaultRatio: 4, // 1:4 -> 100ml nước sôi (thu ~75-80ml cốt đậm)
+        cupSizeMl: 100,
+        hideCups: true,
+        calcNote: 'Một phin tiêu chuẩn chỉ pha được 1 ly mỗi lần. Muốn nhiều ly, dùng thêm phin thay vì tăng lượng bột và nước.',
+        temp: '94°C – 96°C',
+        grind: 'Trung bình thô (Medium-Coarse) • ~700–800 µm (đều hạt, ít bụi mịn)',
+        totalSeconds: 360, // 06:00
+        flavors: ['Đậm đà sâu lắng', 'Hậu vị caramel & cacao', 'Hoàn hảo với sữa đặc'],
+        description: 'Biểu tượng văn hóa cà phê Việt Nam. Quá trình ngâm ủ chậm rãi dưới sức nặng của nắp gài giúp chiết xuất từng giọt cà phê sánh quyện, thơm nồng nàn.',
+        equipment: [
+          'Phin nhôm truyền thống hoặc phin inox (cỡ tiêu chuẩn 170ml)',
+          'Ly thủy tinh chịu nhiệt (có thể cho sẵn 25–30g sữa đặc nếu pha cà phê sữa)',
+          'Cân tiểu ly & ấm đun nước sôi'
+        ],
+        tips: [
+          {
+            title: 'Nhỏ giọt đều, không thành dòng',
+            detail: 'Cà phê nên rơi thành từng giọt đều và hoàn tất trong khoảng 4–6 phút. Nếu chảy thành dòng: bột quá thô hoặc gài nắp quá lỏng. Nếu quá chậm hoặc nghẹt: bột quá mịn hoặc ép nắp quá chặt.'
+          },
+          {
+            title: 'Tráng nóng phin trước khi cho bột',
+            detail: 'Phin nhôm truyền nhiệt nhanh, tráng nước sôi giúp ổn định nhiệt độ trong suốt 5–6 phút nhỏ giọt.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 60,
+            title: 'Ủ nở bột cà phê (Blooming)',
+            waterRatioOfTotal: 0.30, // 30ml trên 100ml
+            note: 'Cho bột vào phin, lắc nhẹ cho phẳng, đặt nắp gài nhẹ nhàng (không ép). Rót 30% nước nóng vào phin cho bột thấm đều. Đậy nắp phin và ủ 1 phút.'
+          },
+          {
+            startSec: 60,
+            endSec: 120,
+            title: 'Châm nước chính lần 1',
+            waterRatioOfTotal: 0.70, // Đạt 70ml
+            note: 'Mở nắp phin, rót tiếp đến mức 70% lượng nước theo vòng tròn nhẹ nhàng rồi đậy nắp giữ nhiệt.'
+          },
+          {
+            startSec: 120,
+            endSec: 240,
+            title: 'Châm nốt lượng nước còn lại',
+            waterRatioOfTotal: 1.00, // Đạt 100ml
+            note: 'Rót nốt 30% nước nóng còn lại. Cà phê bắt đầu nhỏ từng giọt đều đặn, sánh đậm xuống đáy ly.'
+          },
+          {
+            startSec: 240,
+            endSec: 360,
+            title: 'Hoàn tất & Thưởng thức',
+            waterRatioOfTotal: 1.00,
+            note: 'Chờ cà phê nhỏ giọt hết hoàn toàn ở khoảng phút thứ 5–6. Nhấc phin ra, khuấy đều với đường/sữa đặc hoặc thêm đá viên.'
+          }
+        ]
+      },
+      {
+        id: 'aeropress-inverted',
+        title: 'AeroPress (Đảo Ngược)',
+        subtitle: 'Inverted Immersion & Pressure',
+        category: 'Áp suất & Bếp',
+        difficulty: 'Trung cấp',
+        icon: 'arrow-down-circle',
+        defaultCoffee: 16,
+        defaultRatio: 14, // 1:14 -> 224ml
+        cupSizeMl: 224,
+        hideCups: true,
+        calcNote: 'Buồng AeroPress chứa tối đa khoảng 220–250 ml (cả bột lẫn nước). Công thức mặc định đã gần mức đầy, không nên tăng thêm.',
+        temp: '88°C – 92°C',
+        grind: 'Mịn vừa (Fine-Medium) • ~500–600 µm',
+        totalSeconds: 135, // 02:15
+        flavors: ['Tròn vị, ít chua gắt', 'Body dày mượt', 'Hậu ngọt kéo dài'],
+        description: 'Phương pháp đảo ngược (Inverted) ngăn nước rò rỉ sớm qua giấy lọc, kết hợp chiết xuất ngâm ủ toàn phần và lực ép piston tạo ra ly cà phê đậm đà, sạch vị chỉ trong hơn 2 phút.',
+        equipment: [
+          'Bộ dụng cụ AeroPress (thân ống, piston, nắp lọc) & giấy lọc tròn',
+          'Que khuấy AeroPress hoặc thìa gỗ',
+          'Cốc sứ cứng cáp chịu lực ép',
+          'Cân tiểu ly & đồng hồ'
+        ],
+        tips: [
+          {
+            title: 'An toàn khi lật ngược AeroPress',
+            detail: 'Đảm bảo gioăng cao su của piston ăn kín trong thân ống trước khi đổ nước nóng. Dùng cốc cứng, miệng rộng, đặt trên mặt phẳng và lật dứt khoát, tránh xa người vì nước còn rất nóng.'
+          },
+          {
+            title: 'Dừng ép khi nghe tiếng rít khí (Hiss)',
+            detail: 'Khi piston chạm lớp bã và phát ra tiếng xì hơi, hãy dừng lại ngay để tránh ép phần bọt đắng vào ly.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 30,
+            title: 'Đổ toàn bộ nước & Khuấy đều',
+            waterRatioOfTotal: 1.00,
+            note: 'Lắp piston vào đáy ống (đặt ngược trên cân). Cho cà phê vào, rót toàn bộ nước nóng trong 15 giây, sau đó khuấy nhẹ 5–6 vòng cho bột tan đều.'
+          },
+          {
+            startSec: 30,
+            endSec: 95,
+            title: 'Ngâm ủ & Tráng giấy lọc',
+            waterRatioOfTotal: 1.00,
+            note: 'Để cà phê ngâm yên tĩnh đến 01:35. Trong lúc chờ, đặt giấy lọc vào nắp nhựa, tráng nước nóng và vặn chặt nắp vào thân ống.'
+          },
+          {
+            startSec: 95,
+            endSec: 105,
+            title: 'Lật ngược lên cốc & Lắc nhẹ',
+            waterRatioOfTotal: 1.00,
+            note: 'Úp cốc hứng lên đầu nắp lọc, giữ chặt cả hai tay và lật dứt khoát 180° đặt lên bàn. Lắc nhẹ 1 vòng cho lớp bã rơi xuống đáy.'
+          },
+          {
+            startSec: 105,
+            endSec: 135,
+            title: 'Ép chậm đều tay trong 30 giây',
+            waterRatioOfTotal: 1.00,
+            note: 'Dùng trọng lượng cơ thể ấn piston xuống từ từ, ổn định trong 30 giây. Dừng lại ngay khi nghe tiếng xì khí.'
+          }
+        ]
+      },
+      {
+        id: 'french-press',
+        title: 'French Press (Ép Kiểu Pháp)',
+        subtitle: 'James Hoffmann Immersion Method',
+        category: 'Ngâm ủ',
+        difficulty: 'Cơ bản',
+        icon: 'cylinder',
+        defaultCoffee: 30,
+        defaultRatio: 16.5, // ~1:16.5 -> 500ml
+        cupSizeMl: 250,
+        temp: '95°C – 100°C (vừa sôi)',
+        grind: 'Thô vừa (Medium-Coarse) • ~800–900 µm',
+        totalSeconds: 600, // 10:00 (4p ngâm + 5p lắng cặn)
+        flavors: ['Sánh quyện dầu tự nhiên', 'Hậu vị kéo dài', 'Cân bằng êm ái'],
+        description: 'Cải tiến theo phương pháp của James Hoffmann: thay vì dùng lưới ép mạnh xuống tận đáy làm xáo trộn cặn mịn, bạn để bã tự lắng tự nhiên và chỉ đặt lưới lọc ngang mặt nước để rót ra ly cà phê trong trẻo.',
+        equipment: [
+          'Bình French Press (dung tích 500ml – 1000ml)',
+          '2 chiếc thìa canh để vớt bọt (crust)',
+          'Cân tiểu ly & ấm nước nóng'
+        ],
+        tips: [
+          {
+            title: 'Không nhấn piston xuống đáy bình',
+            detail: 'Chỉ hạ lưới lọc vừa chạm mặt nước. Việc này giữ toàn bộ lớp cặn mịn nằm yên dưới đáy bình, giúp ly cà phê không bị lợn cợn.'
+          },
+          {
+            title: 'Vớt sạch lớp bọt nổi (Skimming)',
+            detail: 'Lớp bọt vàng nổi lên sau khi phá vỡ lớp vỏ chứa nhiều dầu oxy hóa và bụi mịn gây vị chát.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 240,
+            title: 'Rót toàn bộ nước & Ngâm 4 phút',
+            waterRatioOfTotal: 1.00,
+            note: 'Cho bột cà phê vào bình, rót dứt khoát toàn bộ lượng nước nóng để làm ướt hết bột. Đậy hờ nắp và để yên trong 4 phút.'
+          },
+          {
+            startSec: 240,
+            endSec: 270,
+            title: 'Phá lớp vỏ (Break the crust) & Vớt bọt',
+            waterRatioOfTotal: 1.00,
+            note: 'Ở phút thứ 4, dùng thìa khuấy nhẹ mặt trên để lớp bã chìm xuống. Dùng 2 thìa vớt bỏ toàn bộ phần bọt và vụn nổi trên bề mặt.'
+          },
+          {
+            startSec: 270,
+            endSec: 570,
+            title: 'Chờ lắng cặn tự nhiên (5–8 phút)',
+            waterRatioOfTotal: 1.00,
+            note: 'Đậy nắp (chưa ấn piston) và chờ ít nhất 5 phút (có thể tới 8 phút). Thời gian này giúp các hạt mịn lắng hoàn toàn xuống đáy và đưa cà phê về nhiệt độ thưởng thức lý tưởng.'
+          },
+          {
+            startSec: 570,
+            endSec: 600,
+            title: 'Đặt lưới ngang mặt nước & Rót chậm',
+            waterRatioOfTotal: 1.00,
+            note: 'Nhấn piston dừng lại ngay tại bề mặt nước. Rót nhẹ nhàng ra bình/cốc và chừa lại khoảng 15ml cặn cuối đáy bình.'
+          }
+        ]
+      },
+      {
+        id: 'cold-brew',
+        title: 'Cold Brew (Ủ Lạnh Truyền Thống)',
+        subtitle: 'Immersion Cold Extraction',
+        category: 'Ngâm ủ',
+        difficulty: 'Cơ bản',
+        icon: 'glass-water',
+        defaultCoffee: 80,
+        defaultRatio: 10, // 1:10 -> 800ml (có thể uống trực tiếp với đá hoặc pha loãng)
+        cupSizeMl: 200,
+        temp: 'Nước lọc nhiệt độ phòng / 4°C',
+        grind: 'Thô (Coarse) • ~900–1100 µm (như muối hạt to / tiêu đập dập)',
+        totalSeconds: 60, // Đồng hồ hỗ trợ 1 phút thao tác chuẩn bị & khuấy ban đầu (thời gian ủ 14-16 tiếng)
+        customDurationLabel: '16 – 20 Giờ (Ủ lạnh)',
+        flavors: ['Ngọt mượt như socola', 'Cảm giác ít chua gắt hơn', 'Tươi mát sảng khoái'],
+        description: 'Chiết xuất chậm bằng nước lạnh trong 16–20 tiếng ở ngăn mát tủ lạnh. Nước lạnh hòa tan ít hợp chất gây chua gắt và đắng chát hơn nước nóng nên ly cà phê cho cảm giác mượt và ngọt hơn.',
+        equipment: [
+          'Bình thủy tinh kín nắp hoặc bình ủ Cold Brew có lõi lọc',
+          'Giấy lọc V60 / túi lọc vải mịn để lọc lại lần cuối cho trong',
+          'Cân tiểu ly & nước lọc tinh khiết'
+        ],
+        tips: [
+          {
+            title: 'Lọc kép qua giấy V60 để tăng độ trong',
+            detail: 'Sau khi lọc qua lưới thô, hãy rót nước cốt Cold Brew qua 1 lớp giấy lọc V60 đã tráng nước. Nước cà phê sẽ trong vắt như hổ phách và bảo quản được tới 7 ngày.'
+          },
+          {
+            title: 'Tỷ lệ pha uống (1:8 đến 1:12)',
+            detail: 'Tỷ lệ 1:10 cho ra cốt đậm vừa vặn để rót trực tiếp lên đá viên. Nếu thích pha với sữa tươi hoặc tonic, hãy chỉnh tỷ lệ về 1:7.'
+          }
+        ],
+        steps: [
+          {
+            startSec: 0,
+            endSec: 25,
+            title: 'Cân bột thô & Rót 50% nước lọc',
+            waterRatioOfTotal: 0.50,
+            note: 'Cho cà phê xay thô vào bình thủy tinh sạch. Rót 50% lượng nước lọc nguội vào và khuấy nhẹ để toàn bộ bột thấm nước.'
+          },
+          {
+            startSec: 25,
+            endSec: 45,
+            title: 'Rót nốt 50% nước & Khuấy đều lần cuối',
+            waterRatioOfTotal: 1.00,
+            note: 'Rót hết phần nước còn lại, khuấy nhẹ vòng tròn để không còn túi khí khô bên trong bột.'
+          },
+          {
+            startSec: 45,
+            endSec: 60,
+            title: 'Đậy kín nắp & Đưa vào ngăn mát tủ lạnh',
+            waterRatioOfTotal: 1.00,
+            note: 'Đậy kín nắp bình để tránh ám mùi thực phẩm trong tủ lạnh. Đặt vào ngăn mát (4°C–6°C) và ủ yên trong 16–20 tiếng.'
+          },
+          {
+            startSec: 60,
+            endSec: 60,
+            title: 'Sau 16–20 giờ: Lọc bã & Đóng chai',
+            waterRatioOfTotal: 1.00,
+            note: 'Lọc tách bã qua rây mịn rồi lọc lại qua giấy lọc V60. Bảo quản trong chai thủy tinh kín ở tủ lạnh dùng ngon nhất trong 5–7 ngày.'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. TRẠNG THÁI ỨNG DỤNG (STATE)
+    // =========================================================================
+    let state = {
+      selectedCategory: 'Tất cả',
+      searchQuery: '',
+      activeRecipe: null,
+      coffeeGrams: 15,
+      ratio: 16,
+      timerSeconds: 0,
+      timerRunning: false,
+      timerInterval: null
+    };
+
+    const CATEGORIES = ['Tất cả', 'Pour-over', 'Áp suất & Bếp', 'Ngâm ủ', 'Truyền thống'];
+
+    // =========================================================================
+    // 3. KHỞI TẠO & RENDER DANH MỤC
+    // =========================================================================
+    function initApp() {
+      renderCategoryFilters();
+      renderRecipeGrid();
+      setupEventListeners();
+      lucide.createIcons();
+    }
+
+    function setupEventListeners() {
+      const searchDesktop = document.getElementById('searchInput');
+      const searchMobile = document.getElementById('searchInputMobile');
+
+      const handleSearch = (e) => {
+        state.searchQuery = norm(e.target.value.trim());
+        // Sync both inputs
+        searchDesktop.value = e.target.value;
+        searchMobile.value = e.target.value;
+        if (state.activeRecipe) {
+          closeRecipeDetail();
+        }
+        renderRecipeGrid();
+      };
+
+      searchDesktop.addEventListener('input', handleSearch);
+      searchMobile.addEventListener('input', handleSearch);
+
+      // Calculator Inputs
+      const coffeeInput = document.getElementById('coffeeInput');
+      const coffeeSlider = document.getElementById('coffeeSlider');
+      const waterInput = document.getElementById('waterInput');
+      const waterSlider = document.getElementById('waterSlider');
+
+      coffeeInput.addEventListener('input', (e) => {
+        const val = parseFloat(e.target.value);
+        if (!isNaN(val) && val > 0) {
+          state.coffeeGrams = val;
+          syncCalculatorUI('coffee');
+        }
+      });
+
+      coffeeSlider.addEventListener('input', (e) => {
+        state.coffeeGrams = parseFloat(e.target.value);
+        syncCalculatorUI('coffee');
+      });
+
+      waterInput.addEventListener('input', (e) => {
+        const val = parseFloat(e.target.value);
+        if (!isNaN(val) && val > 0 && state.ratio > 0) {
+          state.coffeeGrams = Math.round((val / state.ratio) * 10) / 10;
+          syncCalculatorUI('water');
+        }
+      });
+
+      waterSlider.addEventListener('input', (e) => {
+        const val = parseFloat(e.target.value);
+        if (state.ratio > 0) {
+          state.coffeeGrams = Math.round((val / state.ratio) * 10) / 10;
+          syncCalculatorUI('water');
+        }
+      });
+    }
+
+    function renderCategoryFilters() {
+      const container = document.getElementById('categoryFilters');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = state.selectedCategory === cat;
+        return `
+          <button 
+            onclick="selectCategory('${cat}')"
+            class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${
+              isActive 
+                ? 'bg-espresso text-paper shadow-sm' 
+                : 'bg-cream text-roast border border-sand hover:border-espresso/40'
+            }">
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(category) {
+      state.selectedCategory = category;
+      renderCategoryFilters();
+      renderRecipeGrid();
+    }
+
+    function resetFilters() {
+      state.selectedCategory = 'Tất cả';
+      state.searchQuery = '';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('searchInputMobile').value = '';
+      renderCategoryFilters();
+      renderRecipeGrid();
+    }
+
+    function resetToHome() {
+      closeRecipeDetail();
+      resetFilters();
+    }
+
+    function renderRecipeGrid() {
+      const grid = document.getElementById('recipeGrid');
+      const emptyState = document.getElementById('emptyState');
+
+      const filtered = RECIPES.filter(recipe => {
+        const matchesCat = state.selectedCategory === 'Tất cả' || recipe.category === state.selectedCategory;
+        const matchesSearch = !state.searchQuery || 
+          norm(recipe.title).includes(state.searchQuery) ||
+          norm(recipe.subtitle).includes(state.searchQuery) ||
+          norm(recipe.description).includes(state.searchQuery) ||
+          norm(recipe.category).includes(state.searchQuery) ||
+          recipe.flavors.some(f => norm(f).includes(state.searchQuery));
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(recipe => {
+        const defaultWater = Math.round(recipe.defaultCoffee * recipe.defaultRatio);
+        const displayTime = recipe.customDurationLabel || formatTime(recipe.totalSeconds);
+
+        return `
+          <article 
+            onclick="openRecipeDetail('${recipe.id}')"
+            class="group bg-white rounded-3xl border border-sand p-6 shadow-editorial hover:shadow-card-hover hover:-translate-y-1 hover:border-amber-craft/50 transition-all duration-200 cursor-pointer flex flex-col justify-between">
+            <div>
+              <!-- Card Top Header -->
+              <div class="flex items-start justify-between gap-3 mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-cream group-hover:bg-amber-light text-roast group-hover:text-amber-craft flex items-center justify-center transition-colors">
+                  <i data-lucide="${recipe.icon}" class="w-5 h-5"></i>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-cream text-roast border border-sand">
+                    ${recipe.category}
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-olive-light text-olive-craft">
+                    ${recipe.difficulty}
+                  </span>
+                </div>
+              </div>
+
+              <!-- Title & Subtitle -->
+              <p class="text-[11px] font-semibold uppercase tracking-widest text-amber-craft mb-1">
+                ${recipe.subtitle}
+              </p>
+              <h2 class="font-serif text-2xl font-bold text-espresso group-hover:text-amber-craft transition-colors leading-snug">
+                ${recipe.title}
+              </h2>
+              <p class="text-muted text-sm mt-2.5 line-clamp-2 leading-relaxed">
+                ${recipe.description}
+              </p>
+            </div>
+
+            <!-- Specs Strip & CTA -->
+            <div class="mt-6 pt-4 border-t border-sand/80">
+              <div class="grid grid-cols-3 gap-2 text-center bg-cream/60 rounded-2xl p-2.5 mb-4">
+                <div>
+                  <span class="block text-[10px] uppercase text-muted">Tỷ lệ</span>
+                  <span class="font-mono font-bold text-xs text-espresso">1:${recipe.defaultRatio}</span>
+                </div>
+                <div class="border-x border-sand">
+                  <span class="block text-[10px] uppercase text-muted">Định lượng</span>
+                  <span class="font-mono font-bold text-xs text-espresso">${recipe.defaultCoffee}g / ${defaultWater}ml</span>
+                </div>
+                <div>
+                  <span class="block text-[10px] uppercase text-muted">Thời gian</span>
+                  <span class="font-mono font-bold text-xs text-espresso">${displayTime}</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between text-xs font-semibold text-espresso group-hover:text-amber-craft transition-colors">
+                <span>Mở bảng tính & đồng hồ pha</span>
+                <span class="w-7 h-7 rounded-full bg-cream group-hover:bg-amber-craft group-hover:text-white flex items-center justify-center transition-colors">
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 4. CHI TIẾT CÔNG THỨC & BẢNG TÍNH ĐỊNH LƯỢNG THÔNG MINH
+    // =========================================================================
+    function openRecipeDetail(recipeId) {
+      const recipe = RECIPES.find(r => r.id === recipeId);
+      if (!recipe) return;
+
+      pauseTimer();
+      state.activeRecipe = recipe;
+      state.coffeeGrams = recipe.defaultCoffee;
+      state.ratio = recipe.defaultRatio;
+      state.timerSeconds = 0;
+
+      // Toggle views
+      document.getElementById('catalogHeader').classList.add('hidden');
+      document.getElementById('recipeGridSection').classList.add('hidden');
+      document.getElementById('recipeDetailSection').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      // Populate Header & Specs
+      document.getElementById('detailCategoryBadge').textContent = recipe.category;
+      document.getElementById('detailDifficultyBadge').textContent = `Độ khó: ${recipe.difficulty}`;
+      document.getElementById('detailSubtitle').textContent = recipe.subtitle;
+      document.getElementById('detailTitle').textContent = recipe.title;
+      document.getElementById('detailDescription').textContent = recipe.description;
+
+      const iconContainer = document.getElementById('detailIconContainer');
+      iconContainer.innerHTML = `<i data-lucide="${recipe.icon}" class="w-6 h-6"></i>`;
+
+      document.getElementById('detailFlavorTags').innerHTML = recipe.flavors.map(f => `
+        <span class="px-3 py-1 rounded-full text-xs font-medium bg-amber-light text-amber-craft border border-amber-craft/20">
+          ${f}
+        </span>
+      `).join('');
+
+      document.getElementById('specTemp').textContent = recipe.temp;
+      document.getElementById('specTime').textContent = recipe.customDurationLabel || formatTime(recipe.totalSeconds);
+      document.getElementById('specGrind').textContent = recipe.grind;
+
+      // Populate Equipment
+      document.getElementById('equipmentList').innerHTML = recipe.equipment.map(item => `
+        <li class="flex items-start gap-2.5">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-olive-craft shrink-0 mt-0.5"></i>
+          <span>${item}</span>
+        </li>
+      `).join('');
+
+      // Populate Method Tips
+      document.getElementById('methodTipsList').innerHTML = recipe.tips.map(tip => `
+        <div class="bg-white/80 rounded-xl p-3 border border-olive-craft/15">
+          <p class="font-semibold text-espresso text-xs sm:text-sm">${tip.title}</p>
+          <p class="text-xs text-muted mt-1 leading-relaxed">${tip.detail}</p>
+        </div>
+      `).join('');
+
+      // Ice Split visibility
+      const iceBox = document.getElementById('iceSplitBox');
+      const waterLabel = document.getElementById('waterInputLabel');
+      if (recipe.isIced) {
+        iceBox.classList.remove('hidden');
+        waterLabel.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-craft"></span> Tổng nước + đá (Yield)`;
+      } else {
+        iceBox.classList.add('hidden');
+        waterLabel.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-craft"></span> Tổng lượng nước (Yield)`;
+      }
+
+      document.getElementById('cupPresetWrap').classList.toggle('hidden', !!recipe.hideCups);
+      const nb = document.getElementById('calcNoteBox');
+      nb.textContent = recipe.calcNote || '';
+      nb.classList.toggle('hidden', !recipe.calcNote);
+
+      // Sync Calculator & Steps & Timer
+      syncCalculatorUI('init');
+      resetTimerUI();
+      lucide.createIcons();
+    }
+
+    function closeRecipeDetail() {
+      pauseTimer();
+      state.activeRecipe = null;
+      document.getElementById('recipeDetailSection').classList.add('hidden');
+      document.getElementById('catalogHeader').classList.remove('hidden');
+      document.getElementById('recipeGridSection').classList.remove('hidden');
+    }
+
+    function resetCalculatorToDefault() {
+      if (!state.activeRecipe) return;
+      state.coffeeGrams = state.activeRecipe.defaultCoffee;
+      state.ratio = state.activeRecipe.defaultRatio;
+      syncCalculatorUI('init');
+    }
+
+    function setByCups(cups) {
+      if (!state.activeRecipe) return;
+      const targetWater = state.activeRecipe.cupSizeMl * cups;
+      state.coffeeGrams = Math.round((targetWater / state.ratio) * 10) / 10;
+      syncCalculatorUI('cups', cups);
+    }
+
+    function adjustRatio(delta) {
+      const nextRatio = Math.max(2, Math.min(25, Math.round((state.ratio + delta) * 10) / 10));
+      state.ratio = nextRatio;
+      syncCalculatorUI('ratio');
+    }
+
+    function syncCalculatorUI(source, activeCup = null) {
+      const recipe = state.activeRecipe;
+      if (!recipe) return;
+
+      const totalWater = Math.round(state.coffeeGrams * state.ratio);
+
+      // Update Spec Ratio & Calculator Ratio
+      document.getElementById('specRatio').textContent = `1 : ${state.ratio}`;
+      document.getElementById('calculatorRatioDisplay').textContent = `1 : ${state.ratio}`;
+
+      // Update Inputs & Sliders
+      const coffeeInput = document.getElementById('coffeeInput');
+      const coffeeSlider = document.getElementById('coffeeSlider');
+      const waterInput = document.getElementById('waterInput');
+      const waterSlider = document.getElementById('waterSlider');
+
+      if (source !== 'coffee') coffeeInput.value = state.coffeeGrams;
+      coffeeSlider.value = Math.min(100, Math.max(8, state.coffeeGrams));
+
+      if (source !== 'water') waterInput.value = totalWater;
+      waterSlider.value = Math.min(1500, Math.max(50, totalWater));
+
+      // Update Ice Split if Japanese Iced Coffee
+      if (recipe.isIced) {
+        const hotWater = Math.round(totalWater * recipe.hotWaterFraction);
+        const iceWeight = totalWater - hotWater;
+        document.getElementById('hotWaterAmount').textContent = `${hotWater} ml`;
+        document.getElementById('iceAmount').textContent = `${iceWeight} g`;
+      }
+
+      // Highlight cup button if matched
+      document.querySelectorAll('.cup-btn').forEach(btn => {
+        const btnCups = parseInt(btn.getAttribute('data-cups'), 10);
+        const expectedWater = recipe.cupSizeMl * btnCups;
+        const isMatched = activeCup === btnCups || Math.abs(totalWater - expectedWater) <= 5;
+        if (isMatched) {
+          btn.classList.add('bg-amber-craft', 'text-white', 'border-amber-craft');
+          btn.classList.remove('text-roast', 'border-sand');
+        } else {
+          btn.classList.remove('bg-amber-craft', 'text-white', 'border-amber-craft');
+          btn.classList.add('text-roast', 'border-sand');
+        }
+      });
+
+      // Re-render steps with updated water targets
+      renderStepsTimeline();
+      updateTimerHighlights();
+    }
+
+    // =========================================================================
+    // 5. RENDER QUY TRÌNH TỪNG BƯỚC & ĐỒNG HỒ BẤM GIỜ TƯƠNG TÁC
+    // =========================================================================
+    function getEffectivePouringWater() {
+      const recipe = state.activeRecipe;
+      const totalYield = Math.round(state.coffeeGrams * state.ratio);
+      if (recipe.isIced) {
+        return Math.round(totalYield * recipe.hotWaterFraction);
+      }
+      return totalYield;
+    }
+
+    function renderStepsTimeline() {
+      const recipe = state.activeRecipe;
+      if (!recipe) return;
+
+      const pouringWaterTotal = getEffectivePouringWater();
+      const container = document.getElementById('stepsTimelineContainer');
+      document.getElementById('stepCountBadge').textContent = `${recipe.steps.length} Bước`;
+
+      let prevCumulativeWater = 0;
+
+      container.innerHTML = recipe.steps.map((step, index) => {
+        const targetCumulativeWater = Math.round(pouringWaterTotal * step.waterRatioOfTotal);
+        const stepAddedWater = Math.max(0, targetCumulativeWater - prevCumulativeWater);
+        prevCumulativeWater = targetCumulativeWater;
+
+        const timeRange = step.startSec === step.endSec 
+          ? formatTime(step.startSec)
+          : `${formatTime(step.startSec)} – ${formatTime(step.endSec)}`;
+
+        return `
+          <div 
+            id="step-card-${index}" 
+            data-start="${step.startSec}" 
+            data-end="${step.endSec}"
+            onclick="jumpTimerTo(${step.startSec})"
+            title="Nhấn để nhảy đồng hồ tới mốc ${formatTime(step.startSec)}"
+            class="step-card cursor-pointer rounded-2xl border-2 border-sand bg-cream/40 p-4 sm:p-5 transition-all hover:border-amber-craft/50">
+            
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2.5">
+                <span id="step-num-${index}" class="w-7 h-7 rounded-full bg-espresso text-paper font-mono text-xs font-bold flex items-center justify-center">
+                  ${index + 1}
+                </span>
+                <h4 class="font-serif font-bold text-base sm:text-lg text-espresso">
+                  ${step.title}
+                </h4>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-white border border-sand font-mono text-xs font-semibold text-roast">
+                  ${timeRange}
+                </span>
+                ${stepAddedWater > 0 ? `
+                  <span class="px-2.5 py-1 rounded-lg bg-amber-light border border-amber-craft/25 font-mono text-xs font-bold text-amber-craft">
+                    +${stepAddedWater}ml → ${targetCumulativeWater}g
+                  </span>
+                ` : `
+                  <span class="px-2.5 py-1 rounded-lg bg-white border border-sand font-mono text-xs font-semibold text-muted">
+                    Mục tiêu: ${targetCumulativeWater}g
+                  </span>
+                `}
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-roast leading-relaxed pl-9">
+              ${step.note}
+            </p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Timer Logic
+    function toggleTimer() {
+      if (state.timerRunning) {
+        pauseTimer();
+      } else {
+        startTimer();
+      }
+    }
+
+    function startTimer() {
+      if (!state.activeRecipe) return;
+      state.timerRunning = true;
+      state.timerStartedAt = Date.now() - state.timerSeconds * 1000;
+      state.lastStepIdx = currentStepIndex();
+      beep(0.08, 660);
+      requestWakeLock();
+      updateTimerControlsUI();
+      updateTimerHighlights();
+
+      state.timerInterval = setInterval(() => {
+        const secs = Math.floor((Date.now() - state.timerStartedAt) / 1000);
+        if (secs === state.timerSeconds) return;
+        state.timerSeconds = secs;
+        const idx = currentStepIndex();
+        if (idx !== state.lastStepIdx) {
+          state.lastStepIdx = idx;
+          alertStepChange();
+        }
+        updateTimerDisplay();
+        updateTimerHighlights();
+      }, 250);
+    }
+
+    function currentStepIndex() {
+      const r = state.activeRecipe;
+      if (!r) return 0;
+      let idx = 0;
+      r.steps.forEach((s, i) => { if (state.timerSeconds >= s.startSec) idx = i; });
+      return idx;
+    }
+
+    let audioCtx = null;
+    function beep(dur = 0.15, freq = 880) {
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.frequency.value = freq; o.connect(g); g.connect(audioCtx.destination);
+        g.gain.setValueAtTime(0.2, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+    function alertStepChange() {
+      beep(0.2, 880);
+      try { if (navigator.vibrate) navigator.vibrate([200, 100, 200]); } catch (e) {}
+    }
+
+    let wakeLock = null;
+    async function requestWakeLock() {
+      try { if (navigator.wakeLock) wakeLock = await navigator.wakeLock.request('screen'); } catch (e) {}
+    }
+    function releaseWakeLock() {
+      try { if (wakeLock) { wakeLock.release(); wakeLock = null; } } catch (e) {}
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && state.timerRunning) requestWakeLock();
+    });
+
+    function pauseTimer() {
+      releaseWakeLock();
+      state.timerRunning = false;
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+      updateTimerControlsUI();
+    }
+
+    function resetTimer() {
+      pauseTimer();
+      state.timerSeconds = 0;
+      resetTimerUI();
+    }
+
+    function jumpTimerTo(seconds) {
+      state.timerSeconds = seconds;
+      if (state.timerRunning) { state.timerStartedAt = Date.now() - seconds * 1000; state.lastStepIdx = currentStepIndex(); }
+      updateTimerDisplay();
+      updateTimerHighlights();
+    }
+
+    function resetTimerUI() {
+      const recipe = state.activeRecipe;
+      if (!recipe) return;
+
+      document.getElementById('timerDisplay').textContent = '00:00';
+      document.getElementById('timerTotalTarget').textContent = `/ ${formatTime(recipe.totalSeconds)}`;
+      document.getElementById('timerProgressBar').style.width = '0%';
+      document.getElementById('timerStatusDot').className = 'w-2 h-2 rounded-full bg-stone-400';
+      document.getElementById('timerStatusText').textContent = 'Sẵn sàng chiết xuất';
+      document.getElementById('activeStepHeadline').textContent = 'Nhấn "Bắt đầu pha" để đồng hồ dẫn hướng từng mốc rót nước.';
+      
+      const firstStepWater = Math.round(getEffectivePouringWater() * recipe.steps[0].waterRatioOfTotal);
+      document.getElementById('liveTargetWeight').textContent = `${firstStepWater} g`;
+
+      updateTimerControlsUI();
+      updateTimerHighlights();
+    }
+
+    function updateTimerControlsUI() {
+      const btn = document.getElementById('timerStartPauseBtn');
+      const label = document.getElementById('timerPlayLabel');
+      const icon = document.getElementById('timerPlayIcon');
+
+      if (state.timerRunning) {
+        label.textContent = 'Tạm dừng';
+        icon.setAttribute('data-lucide', 'pause');
+        btn.classList.remove('bg-amber-craft', 'hover:bg-amber-bright');
+        btn.classList.add('bg-olive-craft', 'hover:bg-olive-craft/90');
+        document.getElementById('timerStatusDot').className = 'w-2 h-2 rounded-full bg-amber-bright animate-ping';
+        document.getElementById('timerStatusText').textContent = 'Đang chiết xuất...';
+      } else {
+        label.textContent = state.timerSeconds > 0 ? 'Tiếp tục' : 'Bắt đầu pha';
+        icon.setAttribute('data-lucide', 'play');
+        btn.classList.add('bg-amber-craft', 'hover:bg-amber-bright');
+        btn.classList.remove('bg-olive-craft', 'hover:bg-olive-craft/90');
+        document.getElementById('timerStatusDot').className = 'w-2 h-2 rounded-full bg-stone-400';
+        document.getElementById('timerStatusText').textContent = state.timerSeconds > 0 ? 'Đã tạm dừng' : 'Sẵn sàng chiết xuất';
+      }
+      lucide.createIcons();
+    }
+
+    function updateTimerDisplay() {
+      const recipe = state.activeRecipe;
+      if (!recipe) return;
+
+      document.getElementById('timerDisplay').textContent = formatTime(state.timerSeconds);
+      const pct = Math.min(100, (state.timerSeconds / recipe.totalSeconds) * 100);
+      document.getElementById('timerProgressBar').style.width = `${pct}%`;
+
+      if (state.timerSeconds >= recipe.totalSeconds && state.timerRunning) {
+        document.getElementById('timerStatusText').textContent = recipe.customDurationLabel ? 'Xong bước chuẩn bị — hãy ủ lạnh ' + recipe.customDurationLabel : 'Hoàn tất thời gian chiết xuất!';
+        if (state.timerSeconds === recipe.totalSeconds) beep(0.5, 990);
+        document.getElementById('timerStatusDot').className = 'w-2 h-2 rounded-full bg-emerald-400';
+      }
+    }
+
+    function updateTimerHighlights() {
+      const recipe = state.activeRecipe;
+      if (!recipe) return;
+
+      const currentSec = state.timerSeconds;
+      const pouringWaterTotal = getEffectivePouringWater();
+      let activeIndex = 0;
+
+      recipe.steps.forEach((step, idx) => {
+        if (currentSec >= step.startSec) {
+          activeIndex = idx;
+        }
+      });
+
+      const activeStep = recipe.steps[activeIndex];
+      const targetWeight = Math.round(pouringWaterTotal * activeStep.waterRatioOfTotal);
+
+      if (state.timerRunning || currentSec > 0) {
+        document.getElementById('activeStepHeadline').textContent = `Bước ${activeIndex + 1}: ${activeStep.title}`;
+      }
+      document.getElementById('liveTargetWeight').textContent = `${targetWeight} g`;
+
+      // Highlight active step card
+      recipe.steps.forEach((_, idx) => {
+        const card = document.getElementById(`step-card-${idx}`);
+        const badge = document.getElementById(`step-num-${idx}`);
+        if (!card || !badge) return;
+
+        if (idx === activeIndex && (state.timerRunning || currentSec > 0)) {
+          card.classList.add('bg-amber-light/80', 'border-amber-craft', 'active-step-card', 'shadow-sm');
+          card.classList.remove('bg-cream/40', 'border-sand', 'opacity-65');
+          badge.classList.add('bg-amber-craft');
+          badge.classList.remove('bg-espresso', 'bg-olive-craft');
+        } else if (idx < activeIndex && (state.timerRunning || currentSec > 0)) {
+          // Completed step
+          card.classList.remove('bg-amber-light/80', 'border-amber-craft', 'active-step-card', 'shadow-sm');
+          card.classList.add('bg-cream/30', 'border-sand', 'opacity-65');
+          badge.classList.add('bg-olive-craft');
+          badge.classList.remove('bg-espresso', 'bg-amber-craft');
+        } else {
+          // Upcoming step
+          card.classList.remove('bg-amber-light/80', 'border-amber-craft', 'active-step-card', 'shadow-sm', 'opacity-65');
+          card.classList.add('bg-cream/40', 'border-sand');
+          badge.classList.add('bg-espresso');
+          badge.classList.remove('bg-amber-craft', 'bg-olive-craft');
+        }
+      });
+    }
+
+    // =========================================================================
+    // 6. TIỆN ÍCH (HELPERS & MODAL)
+    // =========================================================================
+    function norm(s) {
+      return s.toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function formatTime(totalSec) {
+      const mins = Math.floor(totalSec / 60);
+      const secs = totalSec % 60;
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function toggleTroubleshootModal(show) {
+      const modal = document.getElementById('troubleshootModal');
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    // Close modal when clicking backdrop
+    document.getElementById('troubleshootModal').addEventListener('click', (e) => {
+      if (e.target.id === 'troubleshootModal') {
+        toggleTroubleshootModal(false);
+      }
+    });
+
+    // Boot application
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+<script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
