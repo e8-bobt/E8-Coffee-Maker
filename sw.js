@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ file để chạy offline sau lần mở đầu tiên.
 // Khi sửa nội dung trang, đổi số phiên bản CACHE để máy người dùng tải bản mới.
-const CACHE = 'so-tay-ca-phe-v2';
+const CACHE = 'so-tay-ca-phe-v3';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png',

@@ -336,6 +336,9 @@
   .mt-16 {
     margin-top: calc(var(--spacing) * 16);
   }
+  .mt-\[0\.45rem\] {
+    margin-top: 0.45rem;
+  }
   .mr-1 {
     margin-right: var(--spacing);
   }
@@ -609,6 +612,9 @@
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
     margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .self-start {
+    align-self: flex-start;
   }
   .overflow-hidden {
     overflow: hidden;
@@ -954,6 +960,9 @@
   .font-mono {
     font-family: var(--font-mono);
   }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
   .font-serif {
     font-family: var(--font-serif);
   }
@@ -1235,14 +1244,6 @@
     .hover\:bg-olive-craft:hover {
       background-color: var(--color-olive-craft);
     }
-    .hover\:bg-olive-craft\/90:hover {
-      background-color: color-mix(in srgb, #3D5919 90%, transparent);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .hover\:bg-olive-craft\/90:hover {
-        background-color: color-mix(in oklab, var(--color-olive-craft) 90%, transparent);
-      }
-    }
     .hover\:bg-white\/20:hover {
       background-color: color-mix(in srgb, #fff 20%, transparent);
     }
@@ -1308,6 +1309,9 @@
     }
     .sm\:items-center {
       align-items: center;
+    }
+    .sm\:justify-between {
+      justify-content: space-between;
     }
     .sm\:gap-3 {
       gap: calc(var(--spacing) * 3);
@@ -2212,12 +2216,12 @@
       <div class="mt-6 space-y-4">
         <!-- Under-extraction -->
         <div class="p-5 rounded-2xl bg-amber-light/70 border border-amber-craft/25">
-          <div class="flex items-center justify-between mb-2">
-            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-amber-craft"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-start gap-2.5 leading-snug">
+              <span class="shrink-0 mt-[0.45rem] w-2.5 h-2.5 rounded-full bg-amber-craft"></span>
               1. Chua gắt, mặn, nhạt nhẽo & hậu vị ngắn
             </h3>
-            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-amber-craft border border-amber-craft/20">
+            <span class="self-start shrink-0 text-xs font-sans font-semibold px-3 py-1 rounded-full bg-white text-amber-craft border border-amber-craft/20">
               Under-extracted (Chiết xuất thiếu)
             </span>
           </div>
@@ -2234,12 +2238,12 @@
 
         <!-- Over-extraction -->
         <div class="p-5 rounded-2xl bg-cream border border-sand">
-          <div class="flex items-center justify-between mb-2">
-            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-espresso"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-start gap-2.5 leading-snug">
+              <span class="shrink-0 mt-[0.45rem] w-2.5 h-2.5 rounded-full bg-espresso"></span>
               2. Đắng gắt, chát khô lưỡi (astringent), rỗng vị
             </h3>
-            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-espresso border border-sand">
+            <span class="self-start shrink-0 text-xs font-sans font-semibold px-3 py-1 rounded-full bg-white text-espresso border border-sand">
               Over-extracted (Chiết xuất quá mức)
             </span>
           </div>
@@ -2256,12 +2260,12 @@
 
         <!-- Channeling -->
         <div class="p-5 rounded-2xl bg-olive-light/70 border border-olive-craft/25">
-          <div class="flex items-center justify-between mb-2">
-            <h3 class="font-serif font-bold text-lg text-espresso flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-olive-craft"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
+            <h3 class="font-serif font-bold text-lg text-espresso flex items-start gap-2.5 leading-snug">
+              <span class="shrink-0 mt-[0.45rem] w-2.5 h-2.5 rounded-full bg-olive-craft"></span>
               3. Vừa chua gắt vừa đắng chát lẫn lộn
             </h3>
-            <span class="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-white text-olive-craft border border-olive-craft/20">
+            <span class="self-start shrink-0 text-xs font-sans font-semibold px-3 py-1 rounded-full bg-white text-olive-craft border border-olive-craft/20">
               Channeling (Nước chảy theo rãnh tắt)
             </span>
           </div>
